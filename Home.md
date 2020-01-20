@@ -1,6 +1,6 @@
 ![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIFI/blob/master/opulinks_logo.png)
 
-[Home](https://github.com/dongliu72/test_wiki/wiki) | [Documents](https://github.com/dongliu72/test_wiki/wiki/README-EN)
+[Home](https://github.com/dongliu72/test_wiki/wiki) | [Documents](https://github.com/Opulinks-Tech/OpulinksTech-WIFI/wiki/Documents) | [Demo & Reference](https://github.com/Opulinks-Tech/OpulinksTech-WIFI/wiki/Demo-&-Reference) | [Download](https://github.com/Opulinks-Tech/OpulinksTech-WIFI/wiki/Download) | [Product](https://github.com/Opulinks-Tech/OpulinksTech-WIFI/wiki/Product)  
 
 # [旺凌科技](https://github.com/dongliu72/test_wiki/wiki)
 
