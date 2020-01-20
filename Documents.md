@@ -22,7 +22,7 @@
 ## 工具使用说明文档
 * [OPL1000固件打包和下载工具说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-patch-download-tool-user-guide.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-patch-download-tool-user-guide_ENG.pdf) 
 * [OPL1000管脚复用配置工具说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-pinmux-tool-user-guide.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-pinmux-tool-user-guide_ENG.pdf) 
-* [，如系统初始化，MAC地址设定等](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/.pdf) 
+
 
 ## 省电应用和功耗测量文档
 * [应用于省电的自适应DTIM解决方案](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-Adaptive-DTIM-Solution-Guide.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-Adaptive-DTIM-Solution-Guide_ENG.pdf) 
