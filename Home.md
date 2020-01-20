@@ -36,7 +36,6 @@
 
 
 # SDK和参考设计仓库
-* [A1 SDK Github](https://github.com/Opulinks-Tech/OPL1000A1-SDK.git)
 * [A2 SDK Github](https://github.com/Opulinks-Tech/OPL1000A2-SDK.git)
 * [AWS cloud sensor Github](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT.git)
 * [Coolkit cloud sensor Github](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS.git)
