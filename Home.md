@@ -21,9 +21,9 @@
 
 
 # 联系我们
-电话:  +86 21 60758958 
-邮箱:  sales@opulinks.com  
-地址: 上海市静安区华山路328号御华山28楼  
+* 电话:  +86 21 60758958 
+* 邮箱:  sales@opulinks.com  
+* 地址: 上海市静安区华山路328号御华山28楼  
 
 # 更多
 * wiki主页：https://github.com/Opulinks-Tech/opulinkstech-wiki/wiki  
