@@ -17,9 +17,15 @@
 
 # 主要产品
 ![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/OPL1000_picture.png)
-* [OPL1000 WIFI/BLE双模低功耗芯片](https://opulinks.com/zh/products/)
+* [OPL1000 WIFI/BLE双模低功耗芯片](https://opulinks.com/zh/products/)  
 
-# 應用市場
+# 公司亮点
+* 极大性能- 兼具超低功耗、多模运行、主控特点
+* 应用广泛，市场大
+* 价格低，具有市场竞争优势
+* 自主研发, 精准的研发路线
+
+# 应用市场
 ![Key_Selling_Point ](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/KPS.PNG)
 推动物联网无线连接融合，整合物联网碎片化市场  
 
