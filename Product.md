@@ -25,13 +25,13 @@
 | **最佳功耗与成本版** | **[D3F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3F_v1.zip)   [D3FP](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FP_v1.zip) (无天线版本)** | **[D366F_V11.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366F_V11_F.zip)** | **[D366F_V13.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/D366F_V13.rar)**  |
 
 
+## 其他版本
 * [D3F-模块带外置FLASH 以及天线](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3F_v1.zip)
 * [D3FP-模塊帶外置FLASH, 無天線](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FP_v1.zip)
-* [D3FV-模块带外置FLASH 以及天线, 并带外置LDO](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FV_v1.zip)
+* [D3FV-模块带外置FLASH 以及天线, 并带外置LDO](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FV_v1.zip)  
+
 * [D366F_V11_F-模块带外置FLASH 以及天线](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366F_V11_F.zip)
 * [D366FV_V11_F-模块带外置FLASH 以及天线, 并带外置的 LDO](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366FV_V11_F.zip)
-* [D366F_V12_F-模块带外置FLASH 以及天线]()
-* [D366FV_V12_F-模块带外置FLASH 以及天线, 并带外置的 LDO]()
 
 
 ## 产品和参考设计
