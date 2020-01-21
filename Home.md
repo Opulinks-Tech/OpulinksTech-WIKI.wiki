@@ -35,17 +35,17 @@
 * 电话:  +86 21 60758958 
 * 邮箱:  sales@opulinks.com  
 * 地址: 上海市静安区华山路328号御华山28楼  
-   **深圳旺凌科技有限公司**
+**深圳旺凌科技有限公司**
 * 电话： +86 13424309702  
 * 地址：深圳市南山区朗山路19号源政创业大厦A栋807
   
 ![Netlink](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Netlink.PNG)  
-    **网联通讯股份有限公司**
+**网联通讯股份有限公司**
 * 电话:  +886-3-6682869
 * 地址: 台灣新竹县竹北市复兴三路二段168号9楼之1(暐顺PLAZA 6+)
   
 ![Spatiallink](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Spatiallink.PNG)  
-    **Spatiallink Corporation**
+**Spatiallink Corporation**
 * 电话:  +886-3-6682869
 * 地址: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA
   
