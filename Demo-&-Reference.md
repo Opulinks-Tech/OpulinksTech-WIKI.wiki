@@ -1,7 +1,7 @@
 [Home](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki) | [Documents](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents) | [Demo & Reference](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Demo-&-Reference) | [Download](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Download) | [Product](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product) 
 
 # OPL1000 SDK示例工程演示
-## OPL1000蓝牙配网
+ _OPL1000蓝牙配网_
    * [OPL1000蓝牙配网工程演示](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP)
    * [OPL1000蓝牙配网工程源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/system/blewifi) 
    * [OPL1000蓝牙配网操作说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide.pdf) [[English]](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_ENG.pdf) 
@@ -10,6 +10,7 @@
    * [OPL1000蓝牙配网IOS应用程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/opulinks_iot_ios_app_src.zip)
    * [OPL1000蓝牙配网微信小程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z)  
 
+> OPL1000电流测量
 2. [OPL1000电流测量工程演示](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/current_measure)
  * [OPL1000电流测量工程源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/wifi/wpa2_station) 
  * [OPL1000电流测量操作说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/current_measure/OPL1000-Demo-low-power-current-measure-guide.pdf) 
