@@ -20,10 +20,10 @@
 * [OPL1000 WIFI/BLE双模低功耗芯片](https://opulinks.com/zh/products/)  
 
 # 公司亮点
-* 极大性能- 兼具超低功耗、多模运行、主控特点
+* 极大性能，兼具超低功耗、多模运行、主控特点
 * 应用广泛，市场大
 * 价格低，具有市场竞争优势
-* 自主研发, 精准的研发路线
+* 自主研发，精准的研发路线，难以复制
 
 # 应用市场
 ![Key_Selling_Point ](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/KPS.PNG)
