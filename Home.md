@@ -30,7 +30,7 @@
 推动物联网无线连接融合，整合物联网碎片化市场  
 
 # 联系我们  
-![Opulink](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Opulinks.PNG)  
+![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/opulinks_logo.png)
     **上海旺凌科技有限公司**
 * 电话:  +86 21 60758958 
 * 邮箱:  sales@opulinks.com  
