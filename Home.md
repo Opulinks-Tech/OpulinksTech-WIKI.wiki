@@ -19,6 +19,13 @@
 ![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/OPL1000_picture.png)
 * [OPL1000 WIFI/BLE双模低功耗芯片](https://opulinks.com/zh/products/)
 
+# 應用市場
+* 智能锁
+* 智能称
+* WIFI定位
+* 个人保健
+* 灯&开关
+* 传透模式
 
 # 联系我们
 * 电话:  +86 21 60758958 
