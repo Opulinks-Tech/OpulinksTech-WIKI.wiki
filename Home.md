@@ -20,12 +20,8 @@
 * [OPL1000 WIFI/BLE双模低功耗芯片](https://opulinks.com/zh/products/)
 
 # 應用市場
-* 智能锁
-* 智能称
-* WIFI定位
-* 个人保健
-* 灯&开关
-* 传透模式
+![Key_Selling_Point ](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/KPS.PNG)
+推动物联网无线连接融合，整合物联网碎片化市场  
 
 # 联系我们
 * 电话:  +86 21 60758958 
