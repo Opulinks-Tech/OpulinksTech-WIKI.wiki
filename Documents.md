@@ -1,4 +1,4 @@
-[主页](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki) | [文檔专区](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/文檔专区) | [应用指南](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Demo-&-Reference) | [下载工具](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Download) | [产品设计](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product) 
+[主页](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki) | [文檔专区](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents) | [应用指南](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Demo-&-Reference) | [下载工具](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Download) | [产品设计](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product) 
 
 ## 入门指南 (Getting started)
 
