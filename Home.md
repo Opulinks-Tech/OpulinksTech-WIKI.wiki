@@ -1,6 +1,6 @@
 ![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/opulinks_logo.png)
 
-[主页](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki) | [文件专区](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents) | [应用指南](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Demo-&-Reference) | [下载工具](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Download) | [产品设计](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product)  
+[主页](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki) | [文檔专区](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/文檔专区) | [Demo & Reference](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Demo & Reference) | [下载工具](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Download) | [产品设计](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product)  
 
 # [旺凌科技](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki)
 
