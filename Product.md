@@ -1,14 +1,16 @@
-[Home](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki) | [Documents](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents) | [Demo & Reference](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Demo-&-Reference) | [Download](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Download) | [Product](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product) 
+[主页](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki) | [文檔专区](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents) | [应用指南](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Demo-&-Reference) | [产品设计](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Download) | [Product](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product) 
 
 ## 芯片
-* [OPL1000 WIFI/BLE双模低功耗芯片](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1000-DS-NonNDA.pdf)
-
-## [OPL1000 模块参考设计](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module)
-| **HDK 版本**         | **V1**                                                       | **V11**                                                      | **V12**              |
+* [OPL1000 WIFI/BLE双模低功耗芯片_文件介紹](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1000-DS-NonNDA.pdf)
+  
+## OPL1000 模块方案
+ * [OPL1000 模块参考设计](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module)
+> 模块組合表
+| **HDK 版本**         | **V1**                                                       | **V11**                                                      | **V13**              |
 | -------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | -------------------- |
 | **兼容性**           | **ESP32**                                                    | **ESP8266**                                                  | **ESP8266**          |
-| **性能版**           | **[D3FV](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FV_v1.zip)** | **[D366FV_V11.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366FV_V11_F.zip)** | **[D366FV_V12.F]()** |
-| **最佳功耗与成本版** | **[D3F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3F_v1.zip)   [D3FP](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FP_v1.zip) (无天线版本)** | **[D366F_V11.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366F_V11_F.zip)** | **[D366F_V12.F]()**  |
+| **性能版**           | **[D3FV](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FV_v1.zip)** | **[D366FV_V11.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366FV_V11_F.zip)** | **[D366FV_V13.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/D366FV_V13.rar)** |
+| **最佳功耗与成本版** | **[D3F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3F_v1.zip)   [D3FP](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FP_v1.zip) (无天线版本)** | **[D366F_V11.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366F_V11_F.zip)** | **[D366F_V13.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/D366F_V13.rar)**  |
 * [D3F-模块带外置FLASH 以及天线](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3F_v1.zip)
 * [D3FP-模塊帶外置FLASH, 無天線](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FP_v1.zip)
 * [D3FV-模块带外置FLASH 以及天线, 并带外置LDO](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FV_v1.zip)
