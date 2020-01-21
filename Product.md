@@ -1,8 +1,6 @@
 [主页](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki) | [文檔专区](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents) | [应用指南](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Demo-&-Reference) | [产品设计](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Download) | [Product](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product) 
 
-## 芯片簡介
-    与仅支持单一协议的解决方案相比, OPL1000 开辟了新的创新应用。
-其突破性的架构共享 wi-fi 和 LE 无线电、基带和 mac, 因此可以实现更低的功耗和成本。  
+## 芯片簡介 
     - Wi-Fi 11b 至11Mbps
     - BT 5.0 le + 2Mbps 数据速率 
     - 出色的射频性能 
