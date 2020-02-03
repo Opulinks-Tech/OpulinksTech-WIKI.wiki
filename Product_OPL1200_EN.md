@@ -31,6 +31,9 @@ The OPL1000 complies with ETSI EN 300 328 and EN 300 440 Class 2 (Europe), FCC C
 * 0 to 10 dBm transmit output power  
 * -93 dBm receive sensitivity  
 
+◼ **_Memories_**
+* **_Embedded 8Mbit SPI Flash_**    
+
 ◼ HW Crypto Engine  
 * AES-128/256 bits Encryption  
 * P-192/256 ECDH (Elliptic Curve Diffie-Hellman) Key Generation  
@@ -62,9 +65,8 @@ The OPL1000 complies with ETSI EN 300 328 and EN 300 440 Class 2 (Europe), FCC C
 ◼ Package  
 * 48-pin QFN, 6 mm x 6 mm  
 
-◼ **_Memories_**
-* **_Embedded 8Mbit SPI Flash_**  
+
   
   
-[Document_Download [More details]]  
+[Document_Download [More details]](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1200-DataSheet-NonNDA.pdf)  
 -------------------------------------------------------------------------------
