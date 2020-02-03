@@ -61,7 +61,8 @@ The OPL1000 complies with ETSI EN 300 328 and EN 300 440 Class 2 (Europe), FCC C
 
 ◼ Package  
 * 48-pin QFN, 6 mm x 6 mm  
-
+  
+<font color=#FF0000>紅色字體</font>
 ◼ **_Memories_**
 * **_Embedded 8Mbit SPI Flash_**  
   
