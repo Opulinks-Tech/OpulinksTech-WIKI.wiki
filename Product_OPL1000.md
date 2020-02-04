@@ -7,7 +7,7 @@
 [【OPL1000】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1000) | [【OPL1200】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1200)  
   
  
-## 芯片介紹    
+## 芯片特色    
 The OPL1000 complies with ETSI EN 300 328 and EN 300 440 Class 2 (Europe), FCC CFR47 Part 15 (US), and ARIB STD-T66 (Japan).  
 
 ◼ Processors  
