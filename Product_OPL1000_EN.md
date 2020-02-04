@@ -1,4 +1,4 @@
-[中文](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1000_en)  |  [English](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1200_en)  
+[中文](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1000)  |  [English](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1000_en)  
 
 
 [![home_button](https://github.com/patty-kuo/WIKI_test/blob/master/home_en.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/Home_EN)  [![product_button](https://github.com/patty-kuo/WIKI_test/blob/master/products_en.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/product_EN)  [![SDK_button](https://github.com/patty-kuo/WIKI_test/blob/master/SDK_en.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/SDK_EN)  [![HDK_button](https://github.com/patty-kuo/WIKI_test/blob/master/HDK_en.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/HDK_EN) 
@@ -63,4 +63,4 @@ The OPL1000 complies with ETSI EN 300 328 and EN 300 440 Class 2 (Europe), FCC C
 * 48-pin QFN, 6 mm x 6 mm  
   
   
-[[Doc] More details](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1000-DS-NonNDA.pdf)
+📓 [[Doc] More details](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1000-DS-NonNDA.pdf)
