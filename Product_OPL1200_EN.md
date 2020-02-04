@@ -31,7 +31,7 @@ The OPL1000 complies with ETSI EN 300 328 and EN 300 440 Class 2 (Europe), FCC C
 * 0 to 10 dBm transmit output power  
 * -93 dBm receive sensitivity  
 
-◼ ### ***Memories***  
+◼ ***Memories***  
 * ### ***Embedded 8Mbit SPI Flash***  
 
 ◼ HW Crypto Engine  
