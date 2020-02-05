@@ -63,4 +63,8 @@ The OPL1000 complies with ETSI EN 300 328 and EN 300 440 Class 2 (Europe), FCC C
 * 48-pin QFN, 6 mm x 6 mm  
   
   
-📓 [[Doc] More details](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1000-DS-NonNDA.pdf)
+📓 [[Doc] More details](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1000-DS-NonNDA.pdf)  
+
+--- 
+OPL1000 Series Product   
+:point_right: 【OPL1000】 | [【OPL1200】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1200) 
