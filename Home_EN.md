@@ -1,0 +1,64 @@
+![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/opulinks_logo.png)    
+[中文](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki)  |  [English](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Home_EN)  
+
+[![home_button](https://github.com/patty-kuo/WIKI_test/blob/master/home_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Home_EN)  [![product_button](https://github.com/patty-kuo/WIKI_test/blob/master/products_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_EN)  [![SDK_button](https://github.com/patty-kuo/WIKI_test/blob/master/SDK_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/SDK_EN)  [![HDK_button](https://github.com/patty-kuo/WIKI_test/blob/master/HDK_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/HDK_EN) 
+ [![doc_button](https://github.com/patty-kuo/WIKI_test/blob/master/docu_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents_EN)   [![demo&ref_button](https://github.com/patty-kuo/WIKI_test/blob/master/ref_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/reference_demo_EN)  [![tools_button](https://github.com/patty-kuo/WIKI_test/blob/master/tool_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/tools_EN)    
+  
+
+# Opulinks
+
+Opulinks was founded in 2016. We are a fabless IC design company focus on multi-mode wireless IoT communication Soc. Our first product OPL1000 is an embedded multi-standards 2.4GHz wireless connectivity solution. It integrates Wi-Fi and Bluetooth Smart into one single SoC to make IoT system interconnect design and connect to the cloud much easier with more flexibility. designed from scratch targeting exclusively for emerging IoT product applications where low power is demanded. It delivers industry lowest power consumption, highest performance, hassles free connectivity, scalable network, and lowest system cost.
+
+
+# Milestones 
+
+* 2015.04 - Founded in 2015 by industry experts from world renowned wireless communication companies in Irvine, U.S.
+* 2015.07 - NetlinkC incorporated in Taiwan
+* 2016.12 - Opulinks incorporated in ShangHai，China
+* 2017.08 - Opulinks incorporated in ShenZhen，China
+
+# Main Product
+![OPL1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_S.PNG)
+* [OPL1000 WIFI/BLE multiple wireless standards in the system](https://opulinks.com/products/)  
+
+# Main Competition
+* High performance with low power/  Multimode / MCU
+* Widely application/ Primary market
+* Cost down with high market competitive advantage
+* Technical and  Management Team worked at Broadcom with extensive experience in wireless communication
+
+# Market
+![Key_Selling_Point_EN ](https://github.com/patty-kuo/WIKI_test/blob/master/Key_Selling_Point_EN.PNG)
+To integrate fragmented requirements in IoT market Creating more application scenarios 
+
+# Contact  
+
+**Shenzhen Opulinks Technology Ltd. Shanghai Branch**
+* Tel.:  +86 21 60758958 
+* email:  sales@opulinks.com  
+* Address: F 28, No. 328, Huashan Rd, Shanghai, P.R. China  
+
+**Shenzhen Opulinks Technology Ltd.**
+* Tel.： +86 13424309702  
+* Address：No. 807, Building A, Yuanzheng Venture Building, No. 19 Langshan Road, Nanshan District, Shenzhen
+    
+**Netlink Communication Corp.**
+* Tel.:  +886-3-6682869
+* Address: 9F.-1, ,No.168, Sec. 2, Fuxing 3rd Rd., Zhubei City, Hsinchu County 302, Taiwan, R.O.C. (PLAZA 6+))
+   
+**Spatiallink Corporation**  
+* Tel.:  1949735396  
+* Address: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA
+  
+
+# More
+* wiki：https://github.com/Opulinks-Tech/opulinkstech-wiki/wiki/Home_EN  
+* OPL1000 DataSheet-nonNDA version：https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1000-DS-NonNDA.pdf 
+* Hardware Design Reference：https://github.com/Opulinks-Tech/OPL1000-HDK
+* Hardware Module：https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module
+* Documents：https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc 
+* WeChat Official Accounts：
+![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Opulinks_WeChatOfficialAccounts.jpg)  
+  
+📺 [Product Video Demo](https://opulinks.com/showcase/)  
+--
