@@ -65,3 +65,7 @@ The OPL1200 complies with ETSI EN 300 328 and EN 300 440 Class 2 (Europe), FCC C
   
 
 📓 [詳細介紹](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1200-DataSheet-NonNDA.pdf) 
+  
+---
+OPL1000系列介紹  
+:point_right:[【OPL1000】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1000) | 【OPL1200】 
