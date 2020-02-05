@@ -49,8 +49,9 @@ To integrate fragmented requirements in IoT market Creating more application sce
    
 **Spatiallink Corporation**  
 * Tel.:  1949735396  
-* Address: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA
-  
+* Address: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA  
+
+![location](https://github.com/patty-kuo/WIKI_test/blob/master/location_en.jpg)    
 
 # More
 * wiki：https://github.com/Opulinks-Tech/opulinkstech-wiki/wiki/Home_EN  
