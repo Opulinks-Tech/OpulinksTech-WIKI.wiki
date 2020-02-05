@@ -1,0 +1,26 @@
+[中文](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/HDK)  |  [English](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/HDK_EN)  
+
+[![home_button](https://github.com/patty-kuo/WIKI_test/blob/master/home_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Home_EN)  [![product_button](https://github.com/patty-kuo/WIKI_test/blob/master/products_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_EN)  [![SDK_button](https://github.com/patty-kuo/WIKI_test/blob/master/SDK_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/SDK_EN)  [![HDK_button](https://github.com/patty-kuo/WIKI_test/blob/master/HDK_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/HDK_EN) 
+ [![doc_button](https://github.com/patty-kuo/WIKI_test/blob/master/docu_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents_EN)   [![demo&ref_button](https://github.com/patty-kuo/WIKI_test/blob/master/ref_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/reference_demo_EN)  [![tools_button](https://github.com/patty-kuo/WIKI_test/blob/master/tool_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/tools_EN)   
+
+## OPL1000 HDK Module
+ * [OPL1000 Reference Design [More]](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module)  
+  
+  
+## Overview
+
+| **HDK Version**      | **V1**      | **V11**     | **V13**           |
+| -------------------- | ----------- | ----------- | ------------------|
+| **Compatibility**    | **ESP32**   | **ESP8266** | **ESP8266**       |
+| **Performance**      | **[D3FV](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FV_v1.zip)** | **[D366FV_V11.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366FV_V11_F.zip)** | **[D366FV_V13.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/D366FV_V13.rar)** |
+| **Low Power Consumption** | **[D3F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3F_v1.zip)   [D3FP](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FP_v1.zip) (without Antenna)** | **[D366F_V11.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366F_V11_F.zip)** | **[D366F_V13.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/D366F_V13.rar)**  |
+
+
+## Other Version
+* [D3F -> Modeul with Flash, and Antenna](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3F_v1.zip)
+* [D3FP -> Modeul with Flash](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FP_v1.zip)
+* [D3FV -> Modeul with Flash, Antenna,and LDO](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FV_v1.zip)  
+* [D366F_V11_F -> Modeul with Flash, and Antenna](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366F_V11_F.zip)
+* [D366FV_V11_F -> Modeul with Flash, Antenna,and LDO](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366FV_V11_F.zip)  
+
+---
