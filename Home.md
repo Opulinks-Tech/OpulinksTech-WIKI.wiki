@@ -40,7 +40,7 @@
 * 地址: 上海市静安区华山路328号御华山28楼  
 
 **深圳旺凌科技有限公司**
-* 电话： +86 13424309702  
+* 电话： +86 13 424309702  
 * 地址：深圳市南山区朗山路19号源政创业大厦A栋807
     
 **网联通讯股份有限公司**
@@ -48,7 +48,7 @@
 * 地址: 台灣新竹县竹北市复兴三路二段168号9楼之1(暐顺PLAZA 6+)
    
 **Spatiallink Corporation**
-* 电话: 1949735396
+* 电话: +1 (949)724-1499
 * 地址: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA  
 ![location](https://github.com/patty-kuo/WIKI_test/blob/master/location.jpg)  
 
