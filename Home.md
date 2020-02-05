@@ -1,9 +1,10 @@
-![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/opulinks_logo.png)
+![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/opulinks_logo.png)    
+[中文](https://github.com/patty-kuo/WIKI_test/wiki)  |  [English](https://github.com/patty-kuo/WIKI_test/wiki/Home_EN)  
 
-[![home_button](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/home_button1.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki)  [![demo&ref_button](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/demo%26ref_button1.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Demo-&-Reference)   [![doc_button](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/doccument_button.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents)  [![download_button](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/download_button1.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Download)  [![product_button](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/product_button1.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product)    
+[![home_button](https://github.com/patty-kuo/WIKI_test/blob/master/home_button2.png)](https://github.com/patty-kuo/WIKI_test/wiki)  [![product_button](https://github.com/patty-kuo/WIKI_test/blob/master/product_button2.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/product)  [![SDK_button](https://github.com/patty-kuo/WIKI_test/blob/master/SDK2.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/SDK)  [![HDK_button](https://github.com/patty-kuo/WIKI_test/blob/master/HDK.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/HDK)  [![doc_button](https://github.com/patty-kuo/WIKI_test/blob/master/doccument_button2.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/Documents)  [![demo&ref_button](https://github.com/patty-kuo/WIKI_test/blob/master/ref_button.png)](https://github.com/patty-kuo/WIKI_test/wiki/reference_demo)  [![tool_button](https://github.com/patty-kuo/WIKI_test/blob/master/tool_button2.PNG)](https://github.com/patty-kuo/WIKI_test/wiki/tools) 
 
 
-# [旺凌科技](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki)
+# 旺凌科技
 
 [深圳旺凌科技有限公司 (Opulinks Technology)](https://opulinks.com/zh/) 成立于2016年，是一家专业从事物联网WIFI/BLE双模芯片的研发、设计并提供整套解决方案的高新技术企业。旺凌科技设计的OPL1000芯片是一种嵌入式多标准 2.4 ghz 无线连接解决方案。它将 Wi-Fi 和蓝牙智能集成到一个单一的 SoC 中, 使物联网系统能够更轻松地进行互连设计并连接到云,并具有更高的灵活性。专为需要低功耗的新兴物联网产品应用而设计, 从零开始。它提供了业界最低的功耗、最高的性能、轻松的连接、可扩展的网络和最低的系统成本。
 
@@ -16,7 +17,7 @@
 * 2017.08 - 在深圳注册成立Opulinks深圳分公司
 
 # 主要产品
-![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/OPL1000_picture.png)
+![OPL1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_S.PNG)
 * [OPL1000 WIFI/BLE双模低功耗芯片](https://opulinks.com/zh/products/)  
 
 # 公司亮点
@@ -26,28 +27,26 @@
 * 自主研发，精准的研发路线，难以复制
 
 # 应用市场
-![Key_Selling_Point ](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/KPS.PNG)
+![Key_Selling_Point](https://github.com/patty-kuo/WIKI_test/blob/master/Key_Selling_Point.PNG)
 推动物联网无线连接融合，整合物联网碎片化市场  
 
 # 联系我们  
-![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/opulinks_logo.png)  
-**上海旺凌科技有限公司**
+
+**深圳旺凌科技有限公司上海分公司**
 * 电话:  +86 21 60758958 
 * 邮箱:  sales@opulinks.com  
-* 地址: 上海市静安区华山路328号御华山28楼 
- 
+* 地址: 上海市静安区华山路328号御华山28楼  
+
 **深圳旺凌科技有限公司**
 * 电话： +86 13424309702  
 * 地址：深圳市南山区朗山路19号源政创业大厦A栋807
-  
-![Netlink](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Netlink.PNG)  
+    
 **网联通讯股份有限公司**
 * 电话:  +886-3-6682869
 * 地址: 台灣新竹县竹北市复兴三路二段168号9楼之1(暐顺PLAZA 6+)
-  
-![Spatiallink](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Spatiallink.PNG)  
+   
 **Spatiallink Corporation**
-* 电话:  +886-3-6682869
+* 电话: 1949735396
 * 地址: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA
   
 
@@ -58,16 +57,7 @@
 * 硬件模块资料：https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module
 * 文档资料下载：https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc 
 * 微信公众号：
-![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Opulinks_WeChatOfficialAccounts.jpg)  
-
-
-# SDK和参考设计仓库
-* [A2 SDK Github](https://github.com/Opulinks-Tech/OPL1000A2-SDK.git)
-* [AWS cloud sensor Github](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT.git)
-* [Coolkit cloud sensor Github](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS.git)
-* [Ali cloud sensor Github](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT.git)
-* [Ali cloud light Github](https://github.com/Opulinks-Tech/OPL1000A2-Light-Control-Reference-Code-Ali-Cloud-with-MQTT.git)
+![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Opulinks_WeChatOfficialAccounts.jpg) 
   
-   
-
-[主页](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki) | [应用指南](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Demo-&-Reference) | [文檔专区](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents) | [下载工具](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Download) | [产品设计](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product) 
+📺 [产品视频演示](https://opulinks.com/zh/showcase/)  
+--
