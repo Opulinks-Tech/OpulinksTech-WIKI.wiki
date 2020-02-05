@@ -49,8 +49,8 @@
    
 **Spatiallink Corporation**
 * 电话: 1949735396
-* 地址: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA
-  
+* 地址: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA  
+![location](https://github.com/patty-kuo/WIKI_test/blob/master/location.jpg)  
 
 # 更多
 * wiki主页：https://github.com/Opulinks-Tech/opulinkstech-wiki/wiki  
