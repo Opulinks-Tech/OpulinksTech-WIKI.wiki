@@ -48,7 +48,7 @@
 * 地址: 台灣新竹县竹北市复兴三路二段168号9楼之1(暐顺PLAZA 6+)
    
 **Spatiallink Corporation**
-* 电话: +1 (949)724-1499
+* 电话: +1 (209) 675-9231
 * 地址: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA  
 ![location](https://github.com/patty-kuo/WIKI_test/blob/master/location.jpg)  
 
