@@ -9,7 +9,7 @@
  * [CP210x Windows Drivers](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/CP210x_Windows_Drivers) 
 
 ## OPL1000 Download Tool  
- * [[Doc] User Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/Download/OPL1000-patch-download-tool-user-guide.mht) 
+ * [User Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/Download/OPL1000-patch-download-tool-user-guide.mht) 
  * [[Download] Win10 Version](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/Download/download_RELEASE.exe) 
  * [[Download] WinXP Version](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/Download/download_RELEASE_XP.exe) 
 
