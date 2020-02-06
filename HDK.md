@@ -17,10 +17,15 @@
 
 
 ## 其他版本
-* [D3F-模块带外置FLASH 以及天线](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3F_v1.zip)
-* [D3FP-模塊帶外置FLASH, 無天線](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FP_v1.zip)
-* [D3FV-模块带外置FLASH 以及天线, 并带外置LDO](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FV_v1.zip)  
-* [D366F_V11_F-模块带外置FLASH 以及天线](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366F_V11_F.zip)
-* [D366FV_V11_F-模块带外置FLASH 以及天线, 并带外置的 LDO](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366FV_V11_F.zip)
+* [D3F-模块带外置FLASH 以及天线](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3F_v1.zip) -------> ![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png)
+* [D3FP-模塊帶外置FLASH, 無天線](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FP_v1.zip) --------> ![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png)
+* [D3FV-模块带外置FLASH 以及天线, 并带外置LDO](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FV_v1.zip)  -------> ![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png)
+* [D366F_V11_F-模块带外置FLASH 以及天线](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366F_V11_F.zip)  --------------> ![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png)
+* [D366FV_V11_F-模块带外置FLASH 以及天线, 并带外置的 LDO](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366FV_V11_F.zip)  -------> ![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png)
+
+---  
+## OPL1200 模块組合表 
+| **HDK 版本**         |  🔜  **TBD**     | 
+| -------------------- | --------------------- |  
 
 ---
