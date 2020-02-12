@@ -19,8 +19,8 @@
 ## OPL1000 量产RF测试工具
  * [基于IQ2010的测试工具](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/RF_Test_Tool/RF_Test_Tool) 
  * [基于iTest的测试工具](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/RF_Test_Tool/RF_Test_Tool_with_iTest) 
- * [[文檔] 基于Litepoint射频测试工具安装指南](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/RF_Test_Tool/RF_Test_tool_with_Litepoint_Installation_Guide.pdf) 
- * [[文檔] 基于Itest射频测试工具安装指南](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/RF_Test_Tool/RF_Test_tool_with_iTest_Installation_Guide.pdf) 
+ * [[文檔] 基于Litepoint射频测试工具安装說明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/RF_Test_Tool/RF_Test_tool_with_Litepoint_Installation_Guide.pdf) 
+ * [[文檔] 基于Itest射频测试工具安装說明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/RF_Test_Tool/RF_Test_tool_with_iTest_Installation_Guide.pdf) 
  
 ## OPL1000 量产标定工具 
  * [基于Android APP的标定工具](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/Calibration_Tool) 
