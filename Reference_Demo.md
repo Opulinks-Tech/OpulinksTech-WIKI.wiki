@@ -26,7 +26,7 @@
 > OPL1000基于iperf测量WIFI带宽
  * [OPL1000基于iperf测量WIFI带宽演示](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/iperf)
  * [OPL1000基于iperf测量WIFI带宽工程源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/wifi/iperf) 
- * [[文檔] OPL1000基于iperf测量WIFI带宽操作说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/iperf/OPL1000-Iperf-Measurement-Guide.pdf) 
+ * [[文檔] iperf网络性能测试工具](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/iperf/OPL1000-Iperf-Measurement-Guide.pdf) 
 
 > OPL1000局域网MQTT
  * [OPL1000局域网MQTT应用演示](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/MQTT)
