@@ -4,7 +4,7 @@
  [![doc_button](https://github.com/patty-kuo/WIKI_test/blob/master/docu_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents_EN)   [![demo&ref_button](https://github.com/patty-kuo/WIKI_test/blob/master/ref_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/reference_demo_EN)  [![tools_button](https://github.com/patty-kuo/WIKI_test/blob/master/tool_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/tools_EN)   
 
 # OPL1000 Series HDK Module
- * [[Doc_CN] OPL1000 HDK Development Guide](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1000-HDK%20Development%20Guide_UG1-01-1.pdf)  
+ * [[Doc] OPL1000 HDK Development Guide](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1000-HDK%20_ENG.pdf)  
   
 ## OPL1000 Overview
 
