@@ -41,7 +41,7 @@ To integrate fragmented requirements in IoT market Creating more application sce
 
 **Shenzhen Opulinks Technology Ltd.**
 * Tel.： +86 13424309702  
-* Address：No. 807, Building A, Yuanzheng Venture Building, No. 19 Langshan Road, Nanshan District, Shenzhen
+* Address：Room 2110, Bld. A, Tianxha Taurus plaza, Taoyuan Rd., Nanshan District, Shenzhen, China  
     
 **Netlink Communication Corp.**
 * Tel.:  +886-3-6682869
