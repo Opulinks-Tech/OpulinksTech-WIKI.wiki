@@ -12,7 +12,7 @@
  * [[下载] WinXP 版本](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/Download/download_RELEASE_XP.exe) 
 
 ## OPL1000 量产下载工具
- * [[文檔] 量产下载工具说明文档](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/Download_Tool/MP_download_tool/OPL1000-multiple-dev-download-tool-user-guide.pdf) 
+ * [[文檔] 量产下载工具说明文档](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Tool/MP_Tool/Download_Tool/MP_download_tool/OPL1000-multiple-dev-download-tool-user-guide_UG1-09-1.pdf) 
  * [[下载] Win10 版本](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/Download_Tool/MP_download_tool/opl_mp_win10.exe) 
  * [[下载] WinXP 版本](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Tool/MP_Tool/Download_Tool/MP_download_tool/opl_mp_winxp.exe) 
  
