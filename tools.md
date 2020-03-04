@@ -13,8 +13,7 @@
 
 ## OPL1000 量产下载工具
  * [[文檔] 量产下载工具使用说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Tool/MP_Tool/Download_Tool/MP_download_tool/OPL1000-multiple-dev-download-tool-user-guide_UG1-09-1.pdf) 
- * [[下载] Win10 版本](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/Download_Tool/MP_download_tool/opl_mp_win10.exe) 
- * [[下载] WinXP 版本](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Tool/MP_Tool/Download_Tool/MP_download_tool/opl_mp_winxp.exe) 
+ * [[下载] MP-Tool 支援Win7以上版本](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Tool/MP_Tool/Download_Tool/MP_download_tool/mp_tool.rar)  
  
 ## OPL1000 量产RF测试工具
  * [基于IQ2010的测试工具](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/RF_Test_Tool/RF_Test_Tool) 
