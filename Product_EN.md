@@ -17,12 +17,14 @@
     - Complete hardware security crypto engine
     - DC analog inputs 
   
-![OPL1000_pin](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_pin.PNG) 
+![OPL1000_pin](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_pin.PNG)   
+📓 [[Doc] OPL1000-DataSheet-NonNDA](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1000-DS-NonNDA.pdf)  
   
 --- 
 ### OPL1200
     - Based on OPL1000 Soc，built-in flash  
-![OPL1200_pin](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_pin.PNG)  
+![OPL1200_pin](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_pin.PNG)    
+📓 [[Doc] OPL1200-DataSheet-NonNDA](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1200-DataSheet-NonNDA.pdf)  
  
 OPL1000 Series Products [More]  
 :point_right:[【OPL1000】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1000_en) | [【OPL1200】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1200_en)  
