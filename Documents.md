@@ -5,11 +5,11 @@
 
 
 ## 入门指南  
-* [DEVKIT电路板入门使用指南](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-DEVKIT-getting-start-guide.pdf)  
-* [SDK 入门手册](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-SDK-getting-start-guide.pdf) 
+* [DEVKIT电路板入门使用指南](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-DEVKIT-getting-start-guide_UG1-03-2.pdf)  
+* [SDK 入门手册](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-SDK-getting-start-guide_UG1_10_1.pdf) 
 
 ## SDK 开发说明文档
-* [SDK 开发者指南](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-SDK-Development-guide.pdf) 
+* [SDK 开发者指南](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-SDK-Development-guide_UG1-02-2%20.pdf) 
 
 ## WIFI/BLE模块API说明
 * [WIFI / BLE 模块API 调用说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI-BLE-API-guide.pdf) 
@@ -23,8 +23,8 @@
 * [AT和调试串口切换方法](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-AT-UART-Switch-Command.pdf)  
 
 ## 工具使用说明文档
-* [OPL1000固件打包和下载工具说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-patch-download-tool-user-guide.pdf)  
-* [OPL1000管脚复用配置工具说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-pinmux-tool-user-guide.pdf) 
+* [OPL1000固件打包和下载工具说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-patch-download-tool-user-guide_UG1-05-1.pdf)  
+* [OPL1000管脚复用配置工具说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-pinmux-tool-user-guide_UG1-04-1.pdf) 
 
 
 ## 省电应用和功耗测量文档
