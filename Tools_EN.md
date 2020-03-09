@@ -9,14 +9,14 @@
  * [CP210x Windows Drivers](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/CP210x_Windows_Drivers) 
 
 ## OPL1000 Download Tool  
- * [User Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/Download/OPL1000-patch-download-tool-user-guide.mht) 
+ * [[Doc] User Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-patch-download-tool-user-guide_ENG.pdf) 
+ * [User Guide_Web-version](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/Download/OPL1000-patch-download-tool-user-guide.mht) 
  * [[Download] Win10 Version](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/Download/download_RELEASE.exe) 
  * [[Download] WinXP Version](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/Download/download_RELEASE_XP.exe) 
 
 ## OPL1000 Multi-Download Tool
  * [[Doc] User Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/Download_Tool/MP_download_tool/OPL1000-multiple-dev-download-tool-user-guide.pdf) 
- * [[Download] Win10 Version](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/Download_Tool/MP_download_tool/opl_mp_win10.exe) 
- * [[Download] WinXP Version](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Tool/MP_Tool/Download_Tool/MP_download_tool/opl_mp_winxp.exe) 
+ * [[Download] MP-Tool: Support Win7 and above](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Tool/MP_Tool/Download_Tool/MP_download_tool/mp_tool.rar)  
  
 ## OPL1000 RF Test Tool
  * [RF Test Tool with IQ2010](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/RF_Test_Tool/RF_Test_Tool) 
