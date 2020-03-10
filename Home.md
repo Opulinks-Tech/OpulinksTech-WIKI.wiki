@@ -20,7 +20,8 @@
 
 # 主要产品
 ![OPL1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_S.PNG)
-* [OPL1000 WIFI/BLE双模低功耗芯片](https://opulinks.com/zh/products/)  
+* [OPL1000 WIFI/BLE双模低功耗芯片- 网页介紹](https://opulinks.com/zh/products/)  
+* [产品设计介绍](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product) 
 
 # 公司亮点
 * 极大性能，兼具超低功耗、多模运行、主控特点
