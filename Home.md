@@ -30,7 +30,7 @@
 
 # 应用市场
 ![Key_Selling_Point](https://github.com/patty-kuo/WIKI_test/blob/master/Key_Selling_Point.PNG)
-:small_orange_diamond:推动物联网无线连接融合，整合物联网碎片化市场  
+:bulb:推动物联网无线连接融合，整合物联网碎片化市场  
 
 # 联系我们  
 
