@@ -39,13 +39,18 @@
 * [AT指令和应用举例说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-AT-instruction-set-and-examples.pdf)  
 
 ## 透传说明文档
-* [OPL1000透传应用指导文档](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-透传应用指导文件.pdf) 
+* [OPL1000透传应用指导文档](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-透传应用指导文件.pdf)  
+* [阿里云透传应用说明文档](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-Ali-transparent-transmission-application-guide_UG1-06-1.pdf)
+* [AWS云透传应用说明文档](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-aws-transparent-transmission-application-guide_UG0-07-1.pdf)  
 
 ## Flash管理说明文档
 * [Flash配置和使用说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-Flash-User-Guide.pdf)  
+  
+## 蓝牙配网
+* [蓝牙配网应用设计说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-BLEWIFI-Application-Dev-Guide.pdf)  
+* [TCP客户端基于蓝芽配网说明文檔](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-tcp-client-blewifi-guide_UG1-08-1.pdf)  
 
 ## 其他应用说明文档
-* [蓝牙配网应用设计说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-BLEWIFI-Application-Dev-Guide.pdf)  
 * [基于OPL1000的物联网应用框架说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-IOT-Application-Framework-User-Guide.pdf)  
 * [OPL1000系统初始化说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-system-initialization-brief-introduction.pdf)  
 * [OPL1000 MAC地址设定方法](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI-BLE-MAC-Address-User-Guide.pdf)  
