@@ -14,7 +14,7 @@
 
 ## OPL1000 量产工具
  * [[文檔] 量产工具使用说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Tool/MP_Tool/Download_Tool/MP_download_tool/OPL1000-multiple-dev-download-tool-user-guide_UG1-09-1.pdf) 
- * [[下载] MP-Tool 支援Win7以上版本 & 繁体中文](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Tool/MP_Tool/Download_Tool/MP_download_tool/mp_tool_2.rar)  
+ * [[下载] MP-Tool 支援Win7以上版本 & 繁体中文](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Tool/MP_Tool/Download_Tool/MP_download_tool/mp_tool2.rar)  
  
 ## OPL1000 量产RF测试工具
  * [基于IQ2010的测试工具](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/RF_Test_Tool/RF_Test_Tool) 
