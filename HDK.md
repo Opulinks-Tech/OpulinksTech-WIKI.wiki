@@ -14,9 +14,10 @@
 | **最佳功耗与成本版** | **[D3F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3F_v1.zip)   [D3FP](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FP_v1.zip) (无天线版本)** | **[D366F_V11.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366F_V11_F.zip)** | **[D366F_V13.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/D366F_V13.rar)**  |  N/A  |  
  * [OPL1000 模块参考设计 [了解更多]](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module) 
 
-## OPL1200 模块組合表 
-| **HDK 版本**         |  🔜  **TBD**     | 
-| -------------------- | --------------------- |  
+## OPL1200 模块組合表 ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png)
+| HDK 版本  |    V1    |  
+| --------  | ----- |  
+|  **链结** |  **[OPL1200A2](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/OPL1200A2.rar)** | 
 
 ---
 ## 其他版本  
