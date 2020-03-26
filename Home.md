@@ -56,7 +56,7 @@
 * OPL1000芯片数据手册：https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1000-DS-NonNDA.pdf 
 * 硬件参考设计介绍：https://github.com/Opulinks-Tech/OPL1000-HDK
 * 硬件模块资料：https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module
-* 文档资料下载：https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc 
+* 文档资料下载：https://github.com/Opulinks-Tech/Document 
 * 微信公众号：
 ![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Opulinks_WeChatOfficialAccounts.jpg) 
   
