@@ -8,7 +8,7 @@
 * [SDK 入门手册](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-SDK-getting-start-guide_UG1_10_1.pdf) 
 
 ## SDK 开发说明文档
-* [SDK 开发者指南](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-SDK-Development-guide_UG1-02-2%20.pdf) 
+* [SDK 开发者指南](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-SDK-Development-guide_UG1-02-2.pdf) 
 
 ## WIFI/BLE模块API说明
 * [WIFI / BLE 模块API 调用说明](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-WIFI-BLE-API-guide.pdf) 
