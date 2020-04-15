@@ -63,7 +63,7 @@
  * [工程源码](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT/tree/master/prj_src) 
  * [[文檔] 应用开发指南](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT/tree/master/doc/OPL1000-Reference-Sensor-Device-Ali-cloud-guide.pdf)  
  * [[文檔] Ali云设备五元组码申请 + APP操作](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT/tree/master/doc/OPL1000_ali_key&app_create_guide.pdf)
- * [[文檔] Ali云设备五元组码申请 + 代碼說明](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT/blob/master/doc/Ali-DoorSensor-RX-example-user-guide.pdf)  
+ * [[文檔] Ali云设备五元组码申请 + 代码说明](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Ali-Cloud-with-MQTT/blob/master/doc/Ali-DoorSensor-RX-example-user-guide.pdf)  
 
 > Ali云_智能灯
  * [基于Ali云MQTT协议的智能灯产品参考设计](https://github.com/Opulinks-Tech/OPL1000A2-Light-Control-Reference-Code-Ali-Cloud-with-MQTT)
