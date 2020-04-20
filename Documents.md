@@ -49,5 +49,6 @@
 * [蓝牙配网应用设计说明](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-BLEWIFI-Application-Dev-Guide.pdf)  
 * [基于OPL1000的物联网应用框架说明](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-IOT-Application-Framework-User-Guide.pdf)  
 * [OPL1000系统初始化说明](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-system-initialization-brief-introduction.pdf)  
-* [OPL1000 MAC地址设定方法](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-WIFI-BLE-MAC-Address-User-Guide.pdf)
+* [OPL1000 MAC地址设定方法](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-WIFI-BLE-MAC-Address-User-Guide.pdf)  
+* [新增GATT Service说明文档](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/Add-GATT-Service-User-Guide_UG1-14-01.pdf)
 ---
