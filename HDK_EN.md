@@ -1,7 +1,9 @@
 [中文](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/HDK)  |  [English](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/HDK_EN)  
 
+
 [![home_button](https://github.com/patty-kuo/WIKI_test/blob/master/home_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Home_EN)  [![product_button](https://github.com/patty-kuo/WIKI_test/blob/master/products_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_EN)  [![SDK_button](https://github.com/patty-kuo/WIKI_test/blob/master/SDK_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/SDK_EN)  [![HDK_button](https://github.com/patty-kuo/WIKI_test/blob/master/HDK_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/HDK_EN) 
- [![doc_button](https://github.com/patty-kuo/WIKI_test/blob/master/docu_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents_EN)   [![demo&ref_button](https://github.com/patty-kuo/WIKI_test/blob/master/ref_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/reference_demo_EN)  [![tools_button](https://github.com/patty-kuo/WIKI_test/blob/master/tool_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/tools_EN)   
+ [![doc_button](https://github.com/patty-kuo/WIKI_test/blob/master/docu_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents_EN)  [![sol_en_button](https://github.com/patty-kuo/WIKI_test/blob/master/sol_en.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Solution_EN) [![demo&ref_button](https://github.com/patty-kuo/WIKI_test/blob/master/ref_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/reference_demo_EN)  [![tools_button](https://github.com/patty-kuo/WIKI_test/blob/master/tool_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/tools_EN)    
+    
 
 # OPL1000 Series HDK Module
  * [[Doc] OPL1000 HDK Development Guide](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1000-HDK%20_ENG.pdf)  
@@ -16,8 +18,9 @@
  * [OPL1000 Reference Design [More]](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module)  
 
 ## OPL1200 Overview
-| **HDK Version**         |  🔜  **TBD**     | 
+| **HDK Version**       |  V1     | 
 | -------------------- | --------------------- |  
+|  **Link**            | **[OPL1200A2](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/OPL1200A2.rar)**|
   
 ---  
 ## Other Version
