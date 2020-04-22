@@ -11,8 +11,9 @@
 ## SDK Development
 * [SDK-Development-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-SDK-Development-guide_ENG.pdf) 
 
-## WIFI/BLE API
+## WIFI/BLE
 * [WIFI-BLE-API-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI-BLE-API-guide.pdf) 
+* [BLEWIFI-Application-Dev-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-BLEWIFI-Application-Dev-Guide_ENG.pdf)  
 
 ## IOP Report
 * [ [ZH] WIFI ROUTER INTEROPERABILITY LIST](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI联通性测试报告.pdf) 
@@ -46,8 +47,7 @@
 ## Flash
 * [[ZH] Flash-User-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-Flash-User-Guide.pdf) 
 
-## Others
-* [BLEWIFI-Application-Dev-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-BLEWIFI-Application-Dev-Guide_ENG.pdf) 
+## Others  
 * [IOT-Application-Framework-User-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-IOT-Application-Framework-User-Guide_ENG.pdf) 
 * [System-initialization](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-system-initialization-brief-introduction_ENG.pdf) 
 * [[ZH] OPL1000-WIFI-BLE-MAC-Address-User-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI-BLE-MAC-Address-User-Guide.pdf) 
