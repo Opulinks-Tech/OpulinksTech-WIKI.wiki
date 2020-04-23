@@ -13,7 +13,7 @@
 ## WIFI/BLE
 * [WIFI / BLE 模块API 调用说明](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-WIFI-BLE-API-guide.pdf) 
 * [蓝牙配网应用设计说明](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-BLEWIFI-Application-Dev-Guide.pdf)  
- * [[文檔] OPL1000设定蓝牙配网及蓝牙OTA操作说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide.pdf)  
+ * [设定蓝牙配网及蓝牙OTA操作说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide.pdf)  
 
 ## IOP 互联互通性测试报告
 * [WIFI联通性测试报告](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-WIFI%E8%81%94%E9%80%9A%E6%80%A7%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A.pdf) 
