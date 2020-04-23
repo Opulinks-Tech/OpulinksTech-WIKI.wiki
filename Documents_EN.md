@@ -14,6 +14,7 @@
 ## WIFI/BLE
 * [WIFI-BLE-API-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI-BLE-API-guide.pdf) 
 * [BLEWIFI-Application-Dev-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-BLEWIFI-Application-Dev-Guide_ENG.pdf)  
+ * [BLE setup network and BLE OTA user guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_ENG.pdf) 
 
 ## IOP Report
 * [ [ZH] WIFI ROUTER INTEROPERABILITY LIST](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI联通性测试报告.pdf) 
