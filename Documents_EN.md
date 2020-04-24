@@ -17,8 +17,8 @@
  * [BLE setup network and BLE OTA user guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_ENG.pdf) 
 
 ## IOP Report
-* [ [ZH] WIFI ROUTER INTEROPERABILITY LIST](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-WIFI联通性测试报告.pdf) 
-* [ [ZH] BLE INTEROPERABILITY LIST](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-BLE联通性测试报告.pdf) 
+* [ [ZH] WIFI ROUTER INTEROPERABILITY LIST](https://github.com/Opulinks-Tech/Document/blob/master/Report/IOP_Report/OPL1000-WIFI-Router-Interoperabitily-List.pdf) 
+* [ [ZH] BLE INTEROPERABILITY LIST](https://github.com/Opulinks-Tech/Document/blob/master/Report/IOP_Report/OPL1000-BLE-Interoperability-List.pdf)  
 
 ## Peripheral Application
 * [[ZH] peripheral-PWM-application-notes](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-peripheral-PWM-application-notes.pdf) 
