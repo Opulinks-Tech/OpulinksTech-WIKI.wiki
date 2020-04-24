@@ -16,8 +16,8 @@
  * [设定蓝牙配网及蓝牙OTA操作说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide.pdf)  
 
 ## IOP 互联互通性测试报告
-* [WIFI联通性测试报告](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-WIFI%E8%81%94%E9%80%9A%E6%80%A7%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A.pdf) 
-* [BLE联通性测试报告](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-BLE%E8%81%94%E9%80%9A%E6%80%A7%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A.pdf) 
+* [WIFI联通性测试报告](https://github.com/Opulinks-Tech/Document/blob/master/Report/IOP_Report/OPL1000-WIFI-Router-Interoperabitily-List.pdf) 
+* [BLE联通性测试报告](https://github.com/Opulinks-Tech/Document/blob/master/Report/IOP_Report/OPL1000-BLE-Interoperability-List.pdf)  
 
 ## 外设类应用
 * [PWM端口配置和应用指南](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-peripheral-PWM-application-notes.pdf) 
@@ -26,7 +26,6 @@
 ## 工具使用说明文档
 * [OPL1000固件打包和下载工具说明](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-patch-download-tool-user-guide_UG1-05-1.pdf)  
 * [OPL1000管脚复用配置工具说明](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-pinmux-tool-user-guide_UG1-04-1.pdf) 
-
 
 ## 省电应用和功耗测量文档
 * [应用于省电的自适应DTIM解决方案](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-Adaptive-DTIM-Solution-Guide.pdf)  
