@@ -40,7 +40,7 @@
 
 ## 透传说明文档
 * [OPL1000透传应用指导文档](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-%E9%80%8F%E4%BC%A0%E5%BA%94%E7%94%A8%E6%8C%87%E5%AF%BC%E6%96%87%E4%BB%B6.pdf) 
-* [阿里云透传应用说明文档](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-Ali-transparent-transmission-application-guide_UG1-06-1.pdf)
+* [阿里云透传应用说明文档](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-Ali-transparent-transmission-application-guide_UG1-06-1.2.pdf)
 * [AWS云透传应用说明文档](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-aws-transparent-transmission-application-guide_UG1-07-1.pdf)
 
 ## Flash管理说明文档
