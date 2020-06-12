@@ -28,8 +28,3 @@
  * [[文檔] 应用开发指南](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS/tree/master/doc/OPL1000-Reference-Sensor-Coolkit-cloud-guide.pdf)  
 
 ---  
-  
-🔜   
-* Websocket 門磁 (TBD)  
-* 思格雲 門磁 (TBD)  
-* TCP/IP 門磁 (TBD)  
