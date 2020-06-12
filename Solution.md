@@ -18,9 +18,4 @@
  * [[下载] OPL1000蓝牙配网IOS应用程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/opulinks_iot_ios_app_src.zip)
  * [[下载] OPL1000蓝牙配网微信小程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z)  
   
----
-:soon:     
-* TCP/IP Client (TBD)  
-* Ali透傳 (TBD)    
-* AWS透傳 (TBD)    
-* Websocket (TBD)    
+---  
