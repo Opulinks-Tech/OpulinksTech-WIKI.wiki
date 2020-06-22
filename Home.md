@@ -32,11 +32,6 @@
 :bulb:推动物联网无线连接融合，整合物联网碎片化市场  
 
 # 联系我们  
-**深圳旺凌科技有限公司上海分公司**
-* 电话:  +86 21 60758958 
-* 邮箱:  sales@opulinks.com  
-* 地址: 中国上海市静安区华山路328号御华山28楼  
-
 **深圳旺凌科技有限公司**
 * 电话： +86 13 424309702  
 * 地址：中国深圳市南山区桃园路田厦金牛广场A座2110室 
@@ -48,7 +43,7 @@
 **Spatiallink Corporation**
 * 电话: +1 (209) 675-9231
 * 地址: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA  
-![location](https://github.com/patty-kuo/WIKI_test/blob/master/location.jpg)  
+![location](https://github.com/patty-kuo/WIKI_test/blob/master/global.PNG)  
 
 # 更多
 * wiki主页：https://github.com/Opulinks-Tech/opulinkstech-wiki/wiki  
