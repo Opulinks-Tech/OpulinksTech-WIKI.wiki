@@ -22,7 +22,7 @@
  * [[文檔] 应用开发指南](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT/tree/master/doc/OPL1000-Reference-Sensor-Device-AWS-cloud-guide.pdf)  
  * [[文檔] AWS设备私有密钥申请指南](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Aws-Cloud-with-MQTT/tree/master/doc/OPL1000-aws-key-app-tool-guide.pdf)
 
- > 酷宅云
+ > 酷宅云_门磁
  * [基于酷宅云HTTPS协议的传感器类参考设计](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS)
  * [工程源码](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS/tree/master/prj_src) 
  * [[文檔] 应用开发指南](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS/tree/master/doc/OPL1000-Reference-Sensor-Coolkit-cloud-guide.pdf)  
