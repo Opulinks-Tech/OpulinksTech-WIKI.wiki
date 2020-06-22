@@ -33,12 +33,6 @@ Opulinks was founded in 2016. We are a fabless IC design company focus on multi-
 To integrate fragmented requirements in IoT market Creating more application scenarios 
 
 # Contact  
-
-**Shenzhen Opulinks Technology Ltd. Shanghai Branch**
-* Tel.:  +86 21 60758958 
-* email:  sales@opulinks.com  
-* Address: F 28, No. 328, Huashan Rd, Shanghai, P.R. China  
-
 **Shenzhen Opulinks Technology Ltd.**
 * Tel.： +86 13424309702  
 * Address：Room 2110, Bld. A, Tianxha Taurus plaza, Taoyuan Rd., Nanshan District, Shenzhen, China  
@@ -51,7 +45,7 @@ To integrate fragmented requirements in IoT market Creating more application sce
 * Tel.:  +1 (209) 675-9231  
 * Address: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA  
 
-![location](https://github.com/patty-kuo/WIKI_test/blob/master/location_en.jpg)    
+![location](https://github.com/patty-kuo/WIKI_test/blob/master/global.PNG)    
 
 # More
 * wiki：https://github.com/Opulinks-Tech/opulinkstech-wiki/wiki/Home_EN  
