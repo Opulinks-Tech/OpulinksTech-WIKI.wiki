@@ -4,9 +4,9 @@
  [![doc_button](https://github.com/patty-kuo/WIKI_test/blob/master/docu_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents_EN)  [![sol_en_button](https://github.com/patty-kuo/WIKI_test/blob/master/sol_en.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Solution_EN) [![demo&ref_button](https://github.com/patty-kuo/WIKI_test/blob/master/ref_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/reference_demo_EN)  [![tools_button](https://github.com/patty-kuo/WIKI_test/blob/master/tool_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/tools_EN)    
   
   
-| **Link**                                           | **Application**              | 
-| ---------------------------------------------------| ---------------------|
-| https://github.com/Opulinks-Tech/OPL1000A2-SDK     |![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png) |
+| **Link**                                           | Version | Release Date | **Application** |
+| ---------------------------------------------------|:---------:|:-------------:| ---------------------|
+| https://github.com/Opulinks-Tech/OPL1000A2-SDK     | v19.2 | 2020/6/23 |![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png) |
   
 
 ## OPL1000 SDK Demo 
