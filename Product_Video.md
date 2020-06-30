@@ -14,7 +14,7 @@
 ---  
   
 # 类别: _传感器_ 
-### 产品名称: WIFI门磁  :door: 
+### 产品名称: WIFI 门磁  :door: 
 | [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "vedio") |
 | -------------- | 
 | 📺  [视频演示](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |   
