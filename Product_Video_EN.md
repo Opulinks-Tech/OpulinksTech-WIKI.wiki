@@ -8,7 +8,7 @@
 | [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "vedio")|
 | -------------- |    
 | 📺  [Video](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "video") | 
-| **Features:** 真双模优势、WIFI 配网开发快速、操作简单、免学习 |
+| **Features:** D、WIFI 配网开发快速、操作简单、免学习 |
 | **Functional Description:** 蓝芽快速将物联网连上WIFI              |  
 | **APP Used in Video:** Cloud Intelligence|  
 ---  
