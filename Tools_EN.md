@@ -8,13 +8,13 @@
  * [CH340 Windows Drivers](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/CH340_Windows_Drivers) 
  * [CP210x Windows Drivers](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/CP210x_Windows_Drivers) 
 
-## OPL1000 Download Tool  
+## OPL1000 Code Download Tool for Development
  * [[Doc] User Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-patch-download-tool-user-guide_ENG.pdf) 
  * [User Guide_Web-version](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/Download/OPL1000-patch-download-tool-user-guide.mht) 
  * [[Download] Win10 Version](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/Download/download_RELEASE.exe) 
  * [[Download] WinXP Version](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/Download/download_RELEASE_XP.exe) 
 
-## OPL1000 Multi-Download Tool
+## OPL1000 Multi-Download Tool for Production Line
  * [[Doc] User Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/Download_Tool/MP_download_tool/OPL1000-multiple-dev-download-tool-user-guide.pdf) 
  * [[Download] MP-Tool: Support Win7 and above](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Tool/MP_Tool/Download_Tool/MP_download_tool/mp_tool.rar)  
  
