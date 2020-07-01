@@ -18,7 +18,7 @@
 | [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |
 | -------------- | 
 | 📺  [Video](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |   
-| **Features:** Ultra low power, Low cost, WiFi stay connected to AP while standby |  
+| **Features:** Ultra low power, Low cost, Continuous connection to WiFi AP while standby |  
 | **Cloud:** Alibaba Cloud, Coolkit|  
 | **Standby Average Power Consumption:** 130uA|
 | **Life Cycle:** Usage model - 100 times open/close door per day; battery life of ~6 months with two AA batteries|    
