@@ -4,7 +4,7 @@
      
 
 ## OPL1000系列 HDK模块方案
- * [[文檔] OPL1000 HDK开发指南](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1000-HDK%20Development%20Guide_UG1-01-1.1.pdf) 
+ * [[文檔] OPL1000 HDK开发指南](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/OPL1000-HDK%20Development%20Guide_UG1-01-1.1.pdf) 
   
 ## OPL1000 模块組合表  ![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png)
 | **HDK 版本**    | **V1**         | **V11**      | **V13**       | **V13**    | **V14**    |
