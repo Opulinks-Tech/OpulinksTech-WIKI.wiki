@@ -22,7 +22,7 @@ Founded in 2015, Opulink is a fabless IC design company focusing on multi-mode w
 ![OPL1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_S.PNG)
 * [OPL1000 WIFI/BLE combo-chip in a system](https://opulinks.com/products/)  
 
-# Main Highlight
+# Main Highlights
 * High performance with low power/  Multimode / MCU
 * Widely application/ Primary market
 * Cost down with high market competitive advantage
