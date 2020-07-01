@@ -5,7 +5,7 @@
   
     
 # 蓝芽配网 :satellite:    
-| [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "vedio")|
+| [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "video")|
 | -------------- |    
 | 📺  [视频演示](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "video") | 
 | **特色:** 真双模优势、WIFI 配网开发快速、操作简单、免学习 |
@@ -15,7 +15,7 @@
   
 # 类别: _传感器_ 
 ### 产品名称: WIFI 门磁  :door: 
-| [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "vedio") |
+| [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |
 | -------------- | 
 | 📺  [视频演示](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |   
 | **特色:** 低功耗、低成本、配网操作简单、WiFi长时间连接|  
@@ -29,7 +29,7 @@
   
 # 类别: _灯_   
 ### 产品名称: 球泡灯  :bulb: 
-| [![bulb](https://github.com/patty-kuo/WIKI_test/blob/master/bulb.PNG)](http://118.31.62.158/git/media/light.mp4 "vedio") | 
+| [![bulb](https://github.com/patty-kuo/WIKI_test/blob/master/bulb.PNG)](http://118.31.62.158/git/media/light.mp4 "video") | 
 | -------------- |  
 | 📺  [视频演示](http://118.31.62.158/git/media/light.mp4 "video") | 
 | **特色:** 成本低、配网快、配网操作简单、双向控制| 
@@ -41,7 +41,7 @@
   
 # 类别: _医疗_   
 ### 产品名称: WIFI 温度贴片  :hospital:
-| [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp1.PNG)](http://118.31.62.158/git/media/temp_subtitle.mp4 "vedio") |   
+| [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp1.PNG)](http://118.31.62.158/git/media/temp_subtitle.mp4 "video") |   
 | -------------- | 
 | 📺  [视频演示](http://118.31.62.158/git/media/temp_subtitle.mp4 "video") | 
 | **特色:** 低功耗、低成本、体积小、双向控制、WiFi长时间连接、可搭配云方案及后台管理|  
