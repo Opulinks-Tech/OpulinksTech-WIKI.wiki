@@ -54,5 +54,5 @@
 * 微信公众号：
 ![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Opulinks_WeChatOfficialAccounts.jpg) 
   
-📺 [产品视频演示](https://opulinks.com/zh/showcase/)  
+📺 [产品视频演示](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product_Video)  
 --
