@@ -18,7 +18,7 @@
 | [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |
 | -------------- | 
 | 📺  [Video](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |   
-| **Features:** Ultra low power, Low cost, Continuous connection to WiFi AP while standby |  
+| **Features:** Ultra low power, Low cost, Continuous connection to WiFi AP for low latency |  
 | **Cloud:** Alibaba Cloud, Coolkit|  
 | **Standby Average Power Consumption:** 130uA|
 | **Life Cycle:** Usage model - 100 times open/close door per day; battery life of ~6 months with two AA batteries|    
@@ -44,7 +44,7 @@
 | [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp1.PNG)](http://118.31.62.158/git/media/temp_subtitle.mp4 "video") |   
 | -------------- | 
 | 📺  [Video](http://118.31.62.158/git/media/temp_subtitle.mp4 "video") | 
-| **Features:** Ultra low power, Low cost, Small size, continuous connection to AP while standby, total solution along with iOS/Android App and cloud dashboard management features|  
+| **Features:** Ultra low power, Low cost, Small size, continuous connection to AP for low latency, total solution along with iOS/Android App and cloud dashboard management features|  
 | **Cloud:** Alibaba Cloud, AWS Cloud, Private Cloud| 
 | **Life Cycle:** Reporting temperature data every 20 seconds, expected battery life of about 25 days with CR2032 coin cell battery | 
 | **Functional Description:** Provide remote body temperature monitoring through mobile APP|   
