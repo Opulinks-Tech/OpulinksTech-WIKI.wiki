@@ -4,12 +4,12 @@
  [![doc_button](https://github.com/patty-kuo/WIKI_test/blob/master/docu_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents_EN)  [![sol_en_button](https://github.com/patty-kuo/WIKI_test/blob/master/sol_en.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Solution_EN) [![demo&ref_button](https://github.com/patty-kuo/WIKI_test/blob/master/ref_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/reference_demo_EN)  [![tools_button](https://github.com/patty-kuo/WIKI_test/blob/master/tool_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/tools_EN)  [![video_button](https://github.com/patty-kuo/WIKI_test/blob/master/video_button_en.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product_Video_EN)    
   
   
-# Setup WIFI network by BLE :satellite:    
+# Seamless BLE Assisted WiFi AP Config :satellite:    
 | [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "video")|
 | -------------- |    
 | 📺  [Video](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "video") | 
-| **Features:** True dual-mode architecture, Rapid development, Easy for user to use, No need to learn |
-| **Functional Description:** Quickly connects to the WIFI network through Bluetooth |  
+| **Features:** True dual-mode architecture, Fast development & Time to Market, Ease of use |
+| **Functional Description:** Fast & seamless connection to WIFI network through BLE|  
 | **APP Used in Video:** Cloud Intelligence|  
 ---  
   
@@ -18,10 +18,10 @@
 | [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |
 | -------------- | 
 | 📺  [Video](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |   
-| **Features:** Ultra low power, Low cost, WiFi stay connected with AP while standby |  
+| **Features:** Ultra low power, Low cost, WiFi stay connected to AP while standby |  
 | **Cloud:** Alibaba Cloud, Coolkit|  
 | **Standby Average Power Consumption:** 130uA|
-| **Life Cycle:** 100 times open/close door per day, can last for about 6 months|    
+| **Life Cycle:** Usage model - 100 times open/close door per day; battery life of ~6 months with two AA batteries|    
 | **Functional Description:** To detect door open/close status and immediately display the status on mobile App |  
 | **Customers:** SONOFF| 
 | **APP Display in Video:** eWeLink|   
