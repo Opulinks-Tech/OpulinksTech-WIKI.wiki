@@ -30,7 +30,7 @@
 * [Pinmux-tool-user-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-pinmux-tool-user-guide_ENG.pdf) 
 
 
-## Power saving/ Power consumption
+## Power Saving/ Power Consumption
 * [Daptive-DTIM-Solution-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-Adaptive-DTIM-Solution-Guide_ENG.pdf) 
 * [Power-Consumption-Measurement-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-Power-Consumption-Measurement-Guide_ENG.pdf) 
 * [Power-Saving-Introduction](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-Power-Saving-Introduction_ENG.pdf) 
@@ -41,7 +41,7 @@
 ## AT Instructions
 * [AT-instruction-set-and-examples](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc/en/OPL1000-AT-instruction-set-and-examples_ENG.pdf) 
 
-## Transparent Transmission 
+## OPL1000 As A Transport Channel 
 * [[ZH] OPL1000透传应用指南](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-透传应用指导文件.pdf) 
 * [[ZH] Ali-transparent-transmission-application-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-Ali-transparent-transmission-application-guide_UG1-06-1.pdf)
 * [[ZH] aws-transparent-transmission-application-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Doc/zh_CN/OPL1000-aws-transparent-transmission-application-guide_UG0-07-1.pdf)  
