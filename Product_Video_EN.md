@@ -24,7 +24,7 @@
 | **Life Cycle:** 100 times open/close door per day, can last for about 6 months|    
 | **Functional Description:** To detect door open/close status and immediately display the status on mobile App |  
 | **Customers:** SOnOFF| 
-| **APP Display in Video:** eWeLINE|   
+| **APP Display in Video:** eWeLink|   
 ---  
   
 # Category: _Light_   
@@ -32,7 +32,7 @@
 | [![bulb](https://github.com/patty-kuo/WIKI_test/blob/master/bulb.PNG)](http://118.31.62.158/git/media/light.mp4 "vedio") | 
 | -------------- |  
 | 📺  [Video](http://118.31.62.158/git/media/light.mp4 "video") | 
-| **Features:** Cost down, Simple operation, Quick and east to connect to the cloud, Bi-directional Control| 
+| **Features:** Low cost, Simple operation, Quick and easy to connect to the cloud, Bi-directional Control | 
 | **Cloud:** Alibaba Cloud| 
 | **Functional Description:** Use the mobile APP to control the smart bulb, with on/off, Blink, change color, rhythm lighting etc. functions |  
 | **Customers:** Alibaba| 
