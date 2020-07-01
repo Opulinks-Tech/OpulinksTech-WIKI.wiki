@@ -15,8 +15,8 @@ Founded in 2015, Opulink is a fabless IC design company focusing on multi-mode w
 
 * 2015.04 - Founded in 2015 by industry experts from world renowned wireless communication companies in Irvine, U.S.
 * 2015.07 - NetlinkC incorporated in Taiwan
-* 2016.12 - Opulinks incorporated in ShangHai，China
-* 2017.08 - Opulinks incorporated in ShenZhen，China
+* 2016.12 - Opulinks incorporated in ShangHai, China
+* 2017.08 - Opulinks incorporated in ShenZhen, China
 
 # Main Product
 ![OPL1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_S.PNG)
@@ -26,11 +26,11 @@ Founded in 2015, Opulink is a fabless IC design company focusing on multi-mode w
 * High performance with low power/  Multimode / MCU
 * Widely application/ Primary market
 * Cost down with high market competitive advantage
-* Technical and  Management Team worked at Broadcom with extensive experience in wireless communication
+* Technical and  Management Team with extensive experience in wireless communication industry
 
 # Market
 ![Key_Selling_Point_EN ](https://github.com/patty-kuo/WIKI_test/blob/master/Key_Selling_Point_EN.PNG)
-To integrate fragmented requirements in IoT market Creating more application scenarios 
+To integrate fragmented requirements in IoT market and to enrich more application scenarios 
 
 # Contact  
 **Shenzhen Opulinks Technology Ltd.**
