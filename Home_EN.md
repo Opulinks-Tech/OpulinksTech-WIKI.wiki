@@ -13,7 +13,7 @@ Founded in 2015, Opulink is a fabless IC design company focusing on multi-mode w
 
 # Milestones 
 
-* 2015.04 - Founded in 2015 by industry experts from world renowned wireless communication companies in Irvine, U.S.
+* 2015.04 - Founded in 2015 by industry experts from world renowned wireless communication companies in U.S.
 * 2015.07 - NetlinkC incorporated in Taiwan
 * 2016.12 - Opulinks incorporated in ShangHai, China
 * 2017.08 - Opulinks incorporated in ShenZhen, China
