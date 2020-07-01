@@ -7,7 +7,7 @@
 
 # Opulinks
 
-Opulinks was founded in 2016. We are a fabless IC design company focus on multi-mode wireless IoT communication Soc. Our first product OPL1000 is an embedded multi-standards 2.4GHz wireless connectivity solution. It integrates Wi-Fi and Bluetooth Smart into one single SoC to make IoT system interconnect design and connect to the cloud much easier with more flexibility. designed from scratch targeting exclusively for emerging IoT product applications where low power is demanded. It delivers industry lowest power consumption, highest performance, hassles free connectivity, scalable network, and lowest system cost.  
+Founded in 2015, Opulink is a fabless IC design company focusing on multi-mode wireless IoT communication SoC. Our first product OPL1000 is an embedded multi-standard 2.4GHz wireless connectivity solution. It integrates Wi-Fi and Bluetooth Smart into one single SoC to facilitate IoT system interconnect design and enabling connection to the cloud with ease & more flexibility. Designed from scratch targeting exclusively for emerging IoT product applications where low power is demanded. It delivers industry lowest power consumption, highest performance, hassles free connectivity, scalable network, and lowest system cost.  
 
 :computer:[【Web Page】](https://opulinks.com/)　
 
@@ -20,9 +20,9 @@ Opulinks was founded in 2016. We are a fabless IC design company focus on multi-
 
 # Main Product
 ![OPL1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_S.PNG)
-* [OPL1000 WIFI/BLE multiple wireless standards in the system](https://opulinks.com/products/)  
+* [OPL1000 WIFI/BLE combo-chip in a system](https://opulinks.com/products/)  
 
-# Main Competition
+# Main Strengths
 * High performance with low power/  Multimode / MCU
 * Widely application/ Primary market
 * Cost down with high market competitive advantage
