@@ -5,7 +5,7 @@
   
   
 # Setup WIFI network by BLE :satellite:    
-| [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "vedio")|
+| [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "video")|
 | -------------- |    
 | 📺  [Video](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "video") | 
 | **Features:** True dual-mode architecture, Rapid development, Easy for user to use, No need to learn |
@@ -15,21 +15,21 @@
   
 # Category: _Sensor_ 
 ### Product Name: WIFI Door Sensor  :door: 
-| [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "vedio") |
+| [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |
 | -------------- | 
-| 📺  [Vedio](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |   
+| 📺  [Video](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |   
 | **Features:** Ultra low power, Low cost, WiFi stay connected with AP while standby |  
 | **Cloud:** Alibaba Cloud, Coolkit|  
 | **Standby Average Power Consumption:** 130uA|
 | **Life Cycle:** 100 times open/close door per day, can last for about 6 months|    
 | **Functional Description:** To detect door open/close status and immediately display the status on mobile App |  
-| **Customers:** SOnOFF| 
+| **Customers:** SONOFF| 
 | **APP Display in Video:** eWeLink|   
 ---  
   
 # Category: _Light_   
 ### Product Name: Smart WIFI Bulb  :bulb: 
-| [![bulb](https://github.com/patty-kuo/WIKI_test/blob/master/bulb.PNG)](http://118.31.62.158/git/media/light.mp4 "vedio") | 
+| [![bulb](https://github.com/patty-kuo/WIKI_test/blob/master/bulb.PNG)](http://118.31.62.158/git/media/light.mp4 "video") | 
 | -------------- |  
 | 📺  [Video](http://118.31.62.158/git/media/light.mp4 "video") | 
 | **Features:** Low cost, Simple operation, Quick and easy to connect to the cloud, Bi-directional Control | 
@@ -39,12 +39,12 @@
 | **APP Display in Video:** Cloud Intelligence| 
 ---  
   
-# Category: _Medical treatment_   
-### Product Name: WIFI Temperature Stickers  :hospital:
-| [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp1.PNG)](http://118.31.62.158/git/media/temp_subtitle.mp4 "vedio") |   
+# Category: _Medical Equipment_   
+### Product Name: WiFi/BLE Temperature Monitor Sensor   :hospital:
+| [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp1.PNG)](http://118.31.62.158/git/media/temp_subtitle.mp4 "video") |   
 | -------------- | 
 | 📺  [Video](http://118.31.62.158/git/media/temp_subtitle.mp4 "video") | 
-| **Features:** Ultra low power, Low cost, Small size, Bi-directional Control, WiFi stay connected with AP while standby, Provide total solution along with iOS/Android App and cloud backend management features|  
+| **Features:** Ultra low power, Low cost, Small size, WiFi stay connected with AP while standby, Provide total solution along with iOS/Android App and cloud dashboard management features|  
 | **Cloud:** Alibaba Cloud, AWS Cloud, Private Cloud| 
 | **Life Cycle:** Reporting temperature data every 20 seconds, it can be used continuously for 25 days by one CR2032 coincell battery | 
 | **Functional Description:** Timely report temperature |   
