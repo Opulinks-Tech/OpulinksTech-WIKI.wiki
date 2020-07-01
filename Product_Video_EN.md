@@ -4,37 +4,37 @@
  [![doc_button](https://github.com/patty-kuo/WIKI_test/blob/master/docu_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents_EN)  [![sol_en_button](https://github.com/patty-kuo/WIKI_test/blob/master/sol_en.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Solution_EN) [![demo&ref_button](https://github.com/patty-kuo/WIKI_test/blob/master/ref_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/reference_demo_EN)  [![tools_button](https://github.com/patty-kuo/WIKI_test/blob/master/tool_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/tools_EN)  [![video_button](https://github.com/patty-kuo/WIKI_test/blob/master/video_button_en.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product_Video_EN)    
   
   
-# WIFIBLE :satellite:    
+# Setup WIFI network by BLE :satellite:    
 | [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "vedio")|
 | -------------- |    
 | 📺  [Video](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "video") | 
-| **Features:** Dual-mode、WIFIBLE Rapid development、Easy to use、No need to learn |
-| **Functional Description:** Bluetooth quickly connects the Internet |  
+| **Features:** True dual-mode architecture, Rapid development、Easy for user to use, No need to learn |
+| **Functional Description:** Quickly connects to the WIFI network through Bluetooth |  
 | **APP Used in Video:** Cloud Intelligence|  
 ---  
   
 # Category: _Sensor_ 
-### Product Name: DoorSensor  :door: 
+### Product Name: WIFI Door Sensor  :door: 
 | [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "vedio") |
 | -------------- | 
 | 📺  [Vedio](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |   
-| **Features:** Ultra low power, Cost down, Simple operation, WiFi long-term connection|  
+| **Features:** Ultra low power, Low cost, WiFi stay connected with AP while standby |  
 | **Cloud:** Alibaba Cloud, Coolkit|  
-| **Long-term Standby Average Power Consumption:** 130uA|
-| **Life Cycle:** 100 times tern on&off/Day, can last for about 6 months|    
-| **Functional Description:** Immediately display the status of door sensor on mobile phone |  
+| **Standby Average Power Consumption:** 130uA|
+| **Life Cycle:** 100 times open/close door per day, can last for about 6 months|    
+| **Functional Description:** To detect door open/close status and immediately display the status on mobile App |  
 | **Customers:** SOnOFF| 
-| **APP Display in Video:** 易微联|   
+| **APP Display in Video:** eWELINE|   
 ---  
   
 # Category: _Light_   
-### Product Name: Bulb  :bulb: 
+### Product Name: Smart WIFI Bulb  :bulb: 
 | [![bulb](https://github.com/patty-kuo/WIKI_test/blob/master/bulb.PNG)](http://118.31.62.158/git/media/light.mp4 "vedio") | 
 | -------------- |  
 | 📺  [Video](http://118.31.62.158/git/media/light.mp4 "video") | 
-| **Features:** Cost down, Simple operation, Quickly Connect to the Internet, Bidirectional Control| 
+| **Features:** Cost down, Simple operation, Quick and east to connect to the cloud, Bi-directional Control| 
 | **Cloud:** Alibaba Cloud| 
-| **Functional Description:** Use the mobile phone to control the switch, Blink, change color, rhythm|  
+| **Functional Description:** Use the mobile APP to control the smart bulb, with on/off, Blink, change color, rhythm lighting etc. functions |  
 | **Customers:** Alibaba| 
 | **APP Display in Video:** Cloud Intelligence| 
 ---  
@@ -44,10 +44,10 @@
 | [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp1.PNG)](http://118.31.62.158/git/media/temp_subtitle.mp4 "vedio") |   
 | -------------- | 
 | 📺  [Video](http://118.31.62.158/git/media/temp_subtitle.mp4 "video") | 
-| **Features:** Ultra low power, Cost down, Small size, Bidirectional Control, WiFi long-term connection, Used with cloud solutions and background management|  
+| **Features:** Ultra low power, Low cost, Small size, Bi-directional Control, WiFi stay connected with AP while standby, Provide total solution along with iOS/Android App and cloud backend management features|  
 | **Cloud:** Alibaba Cloud, AWS Cloud, Private Cloud| 
-| **Life Cycle:** Temperature reporting frequency is 20 seconds, CR2032 can be used continuously for 25 days| 
-| **Functional Description:** Timely report temperature, multiple devices can be detected simultaneously through mobile phone|   
+| **Life Cycle:** Reporting temperature data every 20 seconds, it can be used continuously for 25 days by one CR2032 coincell battery | 
+| **Functional Description:** Timely report temperature |   
 | **Customers:** eBio|   
 | **APP Display in Video:** Selfcare|     
 ---   
