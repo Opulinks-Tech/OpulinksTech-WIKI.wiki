@@ -9,13 +9,12 @@
  * [[Doc] OPL1000 HDK Development Guide](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1000-HDK%20_ENG.pdf)  
   
 ## OPL1000 Overview
-
-| **HDK Version**      | **V1**      | **V11**     | **V13**           |
-| -------------------- | ----------- | ----------- | ------------------|
-| **Compatibility**    | **ESP32**   | **ESP8266** | **ESP8266**       |
-| **Performance**      | **[D3FV](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FV_v1.zip)** | **[D366FV_V11.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366FV_V11_F.zip)** | **[D366FV_V13.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/D366FV_V13.rar)** |
-| **Low Power Consumption** | **[D3F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3F_v1.zip)   [D3FP](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D3FP_v1.zip) (without Antenna)** | **[D366F_V11.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/History/D366F_V11_F.zip)** | **[D366F_V13.F](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/Module/D366F_V13.rar)**  |  
- * [OPL1000 Reference Design [More]](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module)  
+| **HDK Version**    | **V1**         | **V11**      | **V13**       | **V13**    | **V14**    |
+| -------------- | -------------- | ------------ | --------------|------------|------------|
+| **Compatibility**      | **ESP32**      | **ESP8266**  | **ESP8266**   |  **ESP32** | **ESP8266**| 
+| **Performance**      | **[D3FV](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/Module/History/D3FV_v1.zip)** | **[D366FV_V11.F](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/Module/History/D366FV_V11_F.zip)** | **[D366FV_V13.F](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/Module/D366FV_V13.F.rar)** |  **[D332FV_V13.S](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/Module/D332FV_V13.S.rar)**   | **[D366FV_V14](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/Module/D366FV_V14.rar)** |
+| **Low Power Consumption** | **[D3F](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/Module/History/D3F_v1.zip)   [D3FP](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/Module/History/D3FP_v1.zip) (without Antenna)** | **[D366F_V11.F](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/Module/History/D366F_V11_F.zip)** | **[D366F_V13.F](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/Module/D366F_V13.F.rar)**  |  N/A  | **[D366F_V14](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/Module/D366F_V14.rar)** |  
+  
 
 ## OPL1200 Overview
 | **HDK Version**       |  V1     | 
