@@ -22,7 +22,7 @@
 | **Cloud:** Alibaba Cloud, Coolkit|  
 | **Standby Average Power Consumption:** 130uA|
 | **Life Cycle:** Usage model - 100 times open/close door per day; battery life of ~6 months with two AA batteries|    
-| **Functional Description:** To detect door open/close status and immediately display the status on mobile App |  
+| **Functional Description:** Wireless remote monitoring of key assets such as door/window/safe box/firearm cabinet, etc. |  
 | **Customers:** SONOFF| 
 | **APP Display in Video:** eWeLink|   
 ---  
@@ -32,9 +32,9 @@
 | [![bulb](https://github.com/patty-kuo/WIKI_test/blob/master/bulb.PNG)](http://118.31.62.158/git/media/light.mp4 "video") | 
 | -------------- |  
 | 📺  [Video](http://118.31.62.158/git/media/light.mp4 "video") | 
-| **Features:** Low cost, Simple operation, Quick and easy to connect to the cloud, Bi-directional Control | 
+| **Features:** Low cost, Quick connect to the cloud, Bi-directional Control | 
 | **Cloud:** Alibaba Cloud| 
-| **Functional Description:** Use the mobile APP to control the smart bulb, with on/off, Blink, change color, rhythm lighting etc. functions |  
+| **Functional Description:** Use mobile APP to control smart bulb with on/off, blinking, color change, rhythmic lighting etc. functions |  
 | **Customers:** Alibaba| 
 | **APP Display in Video:** Cloud Intelligence| 
 ---  
@@ -44,10 +44,10 @@
 | [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp1.PNG)](http://118.31.62.158/git/media/temp_subtitle.mp4 "video") |   
 | -------------- | 
 | 📺  [Video](http://118.31.62.158/git/media/temp_subtitle.mp4 "video") | 
-| **Features:** Ultra low power, Low cost, Small size, WiFi stay connected with AP while standby, Provide total solution along with iOS/Android App and cloud dashboard management features|  
+| **Features:** Ultra low power, Low cost, Small size, continuous connection to AP while standby, total solution along with iOS/Android App and cloud dashboard management features|  
 | **Cloud:** Alibaba Cloud, AWS Cloud, Private Cloud| 
-| **Life Cycle:** Reporting temperature data every 20 seconds, it can be used continuously for 25 days by one CR2032 coincell battery | 
-| **Functional Description:** Timely report temperature |   
+| **Life Cycle:** Reporting temperature data every 20 seconds, expected battery life of about 25 days with CR2032 coin cell battery | 
+| **Functional Description:** Provide remote body temperature monitoring through mobile APP|   
 | **Customers:** eBio|   
 | **APP Display in Video:** Selfcare|     
 ---   
