@@ -22,7 +22,7 @@
 | **Cloud:** Alibaba Cloud, Coolkit|  
 | **Standby Average Power Consumption:** 130uA|
 | **Life Cycle:** Usage model - 100 times open/close door per day; battery life of ~6 months with two AA batteries|    
-| **Functional Description:** Wireless remote monitoring of key assets such as door/window/safe box/firearm cabinet, etc. |  
+| **Functional Description:** Wireless remote monitoring of key assets such as doors/windows/safe boxes/firearm cabinets, etc. |  
 | **Customers:** SONOFF| 
 | **APP Display in Video:** eWeLink|   
 ---  
