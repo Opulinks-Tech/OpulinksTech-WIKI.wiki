@@ -24,7 +24,7 @@
 | **Life Cycle:** 100 times open/close door per day, can last for about 6 months|    
 | **Functional Description:** To detect door open/close status and immediately display the status on mobile App |  
 | **Customers:** SOnOFF| 
-| **APP Display in Video:** eWELINE|   
+| **APP Display in Video:** eWeLINE|   
 ---  
   
 # Category: _Light_   
