@@ -8,7 +8,7 @@
 | [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "vedio")|
 | -------------- |    
 | 📺  [Video](http://118.31.62.158/git/media/WIFIBLE_subtitle.mp4 "video") | 
-| **Features:** True dual-mode architecture, Rapid development、Easy for user to use, No need to learn |
+| **Features:** True dual-mode architecture, Rapid development, Easy for user to use, No need to learn |
 | **Functional Description:** Quickly connects to the WIFI network through Bluetooth |  
 | **APP Used in Video:** Cloud Intelligence|  
 ---  
