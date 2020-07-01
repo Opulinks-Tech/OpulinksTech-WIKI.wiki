@@ -8,7 +8,7 @@
 | ---------------------------------------------------| ---------------------|
 | https://github.com/Opulinks-Tech/OPL1000A2-Iot-Solution |![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png) |  
 ---  
-## OPL1000 BLE Config AP
+## Seamless BLE Assisted WiFi AP Config
  * [OPL1000 BLE_config_AP demo](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP)
  * [OPL1000 BLE_config_AP source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/system/blewifi) 
  * [[Doc] OPL1000 BLE setup network user guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_ENG.pdf) 
