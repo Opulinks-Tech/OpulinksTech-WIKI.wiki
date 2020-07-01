@@ -45,6 +45,6 @@
 > 演示OPL1000（TCP客户端）和TCP服务器端之间的TCP数据通信，在启用OPL1000智能睡眠工作模式时
  * [OPL1000 TCP客户端通信演示](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/TCP_Client)
  * [OPL1000 TCP客户端通信工程源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/system/blewifi) 
- * [[文檔] OPL1000-TCP客户端基于蓝芽配网说明文檔](https://github.com/Opulinks-Tech/OPL1000A2-SDK/blob/master/Demo/TCP_Client/OPL1000-tcp-client-blewifi-guide_UG1-08-1.pdf)
+ * [[文檔] OPL1000-TCP客户端基于蓝芽配网说明文檔](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/TCP_Client/OPL1000-tcp-client-blewifi-guide_UG1-08-1.pdf)
   
 ---
