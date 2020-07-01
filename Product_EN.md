@@ -6,7 +6,7 @@
 
 [【OPL1000】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1000_en) | [【OPL1200】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1200_en)    
   
- ## Soc Introduction 
+ ## SoC Introduction 
 ### OPL1000
     - Wi-Fi 11b up to 11Mbps
     - BT 5.0LE + 2Mbps data rate
@@ -23,7 +23,7 @@
   
 --- 
 ### OPL1200
-    - Based on OPL1000 Soc，built-in flash  
+    - Based on OPL1000 SoC with built-in flash  
 ![OPL1200_pin](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_pin.PNG)    
 📓 [[Doc] OPL1200-DataSheet-NonNDA](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1200-DataSheet-NonNDA.pdf)  
  
