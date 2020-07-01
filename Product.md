@@ -19,14 +19,14 @@
     - 直流模拟输入   
 ![OPL1000_pin](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_pin.PNG)  
   
-📓 [[Doc] OPL1000-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/blob/master/DataSheet/OPL1000-DS-NonNDA.pdf)  
+📓 [[文檔] OPL1000-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/raw/master/DataSheet/OPL1000-DS-NonNDA.pdf)  
   
 --- 
 ### OPL1200
     - 基于OPL1000芯片上，内置flash  
 ![OPL1200_pin](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_pin.PNG)  
   
-📓 [[Doc] OPL1200-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/blob/master/DataSheet/OPL1200-DataSheet-NonNDA_DS0-01-1.1.pdf)  
+📓 [[Doc] OPL1200-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/raw/master/DataSheet/OPL1200-DataSheet-NonNDA_DS0-01-1.1.pdf)  
 
 OPL1000系列詳細介紹  
 :point_right:[【OPL1000】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1000) | [【OPL1200】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1200)  
