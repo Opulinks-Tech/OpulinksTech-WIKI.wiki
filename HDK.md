@@ -3,17 +3,14 @@
 [![home_button](https://github.com/patty-kuo/WIKI_test/blob/master/home_button2.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki)  [![product_button](https://github.com/patty-kuo/WIKI_test/blob/master/product_button2.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product)  [![SDK_button](https://github.com/patty-kuo/WIKI_test/blob/master/SDK2.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/SDK)  [![HDK_button](https://github.com/patty-kuo/WIKI_test/blob/master/HDK.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/HDK)  [![doc_button](https://github.com/patty-kuo/WIKI_test/blob/master/doccument_button2.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents)   [![sol_button](https://github.com/patty-kuo/WIKI_test/blob/master/sol.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Solution)  [![demo&ref_button](https://github.com/patty-kuo/WIKI_test/blob/master/ref_button.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/reference_demo)  [![tool_button](https://github.com/patty-kuo/WIKI_test/blob/master/tool_button2.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/tools)  [![video_button](https://github.com/patty-kuo/WIKI_test/blob/master/video_button.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product_Video) 
      
 
-## OPL1000系列 HDK模块方案
- * [[文檔] OPL1000 HDK开发指南](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/OPL1000-HDK%20Development%20Guide_UG1-01-1.1.pdf)  
-　　
-   
-### OPL1000 模块組合表  👉 [前往](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module)  
-  
-### OPL1200 模块組合表  👉 [前往](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module)  
-
-### OPL1200 球泡灯通用模组  👉 [前往](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module)  
+## HDK模块方案
+* OPL1000模块組合表  👉 [前往](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module)  
+* OPL1200 模块  👉 [前往](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module)  
+* OPL1200 球泡灯通用模组  👉 [前往](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module)    
   
   
+* [[文檔] OPL1000 HDK开发指南](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/OPL1000-HDK%20Development%20Guide_UG1-01-1.1.pdf)  
+      
 ---
 ## 其他版本  
 | 其他版本  | 适用  |
