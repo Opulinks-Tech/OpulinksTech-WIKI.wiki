@@ -49,10 +49,11 @@ To integrate fragmented requirements in IoT market and to enrich more applicatio
 
 # More
 * wiki：https://github.com/Opulinks-Tech/opulinkstech-wiki/wiki/Home_EN  
-* OPL1000 DataSheet-nonNDA version：https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/OPL1000-DS-NonNDA.pdf 
+* OPL1000 DataSheet-nonNDA version：https://github.com/Opulinks-Tech/Document/raw/master/DataSheet/OPL1000-DS-NonNDA.pdf
+* OPL1200 DataSheet-nonNDA version：https://github.com/Opulinks-Tech/Document/raw/master/DataSheet/OPL1200-DataSheet-NonNDA_DS0-01-1.1.pdf
 * Hardware Design Reference：https://github.com/Opulinks-Tech/OPL1000-HDK
 * Hardware Module：https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module
-* Documents：https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Doc 
+* Documents：https://github.com/Opulinks-Tech/Document   
 * WeChat Official Accounts：
 ![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Opulinks_WeChatOfficialAccounts.jpg)  
   
