@@ -20,7 +20,7 @@
 | --------  | ----- |  
 |  **链结** |  **[OPL1200A2](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/Module/OPL1200A2.rar)** |  
   
-## OPL1200 球泡灯通用模组 ##  
+## OPL1200 球泡灯通用模组 ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png)  
 | 釋出日期  | 2020/06/30 | 
 | --------  | ----- |  
 |  **链结** |  **[Light_OPL1200](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/Module/light_OPL1200.rar)** | 
