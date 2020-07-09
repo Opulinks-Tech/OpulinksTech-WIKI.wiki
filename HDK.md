@@ -9,7 +9,7 @@
 * OPL1200 球泡灯通用模组  👉 [下载](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/Module/light_OPL1200.rar)    
   
   
-* [[文檔] OPL1000 HDK开发指南](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/OPL1000-HDK%20Development%20Guide_UG1-01-1.1.pdf)  
+* [[文檔] OPL1000 HDK开发指南](https://github.com/Opulinks-Tech/Document/raw/master/HDK/OPL1000-HDK-Development-Guide_UG1-01-1.1.pdf)  
       
 ---
 ## 其他版本  
