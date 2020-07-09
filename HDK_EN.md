@@ -6,9 +6,9 @@
       
   
 ## OPL1000 Series HDK Module
-* OPL1000 Overview      👉 [Go](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module)  
-* OPL1200 Module        👉 [Download](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/Module/OPL1200A2.rar)  
-* OPL1200 Light Module  👉 [Download](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/Module/light_OPL1200.rar)    
+* OPL1000 Overview      👉 [**Go**](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module)  
+* OPL1200 Module        👉 [**Download**](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/Module/OPL1200A2.rar)  
+* OPL1200 Light Module  👉 [**Download**](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/Module/light_OPL1200.rar)    
   
   
 * [[Doc_ZH] OPL1000 HDK Development Guide](https://github.com/Opulinks-Tech/Document/raw/master/HDK/OPL1000-HDK-Development-Guide_UG1-01-1.1.pdf)  
