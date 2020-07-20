@@ -64,7 +64,7 @@ The OPL1200 complies with ETSI EN 300 328 and EN 300 440 Class 2 (Europe), FCC C
 * 48-pin QFN, 6 mm x 6 mm  
   
 
-📓 [[文檔] OPL1200-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/raw/master/DataSheet/OPL1200-DataSheet-NonNDA_DS0-01-1.1.pdf) 
+📓 [[文檔] OPL1200-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/raw/master/DataSheet/OPL1200-DataSheet-NonNDA_DS0-01-1.2.pdf) 
   
 ---
 OPL1000系列   
