@@ -5,9 +5,9 @@
   
   
 # Seamless BLE Assisted WiFi AP Config :satellite:    
-| [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](http://118.31.62.158/git/media/WIFIBLE_en.mp4 "video")|
+| [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](http://118.31.62.158/git/media/WIFIBLE_en1.mp4 "video")|
 | -------------- |    
-| 📺  [Video](http://118.31.62.158/git/media/WIFIBLE_en.mp4 "video") | 
+| 📺  [Video](http://118.31.62.158/git/media/WIFIBLE_en1.mp4 "video") | 
 | **Features:** True dual-mode architecture, Fast development & Time to Market, Ease of use |
 | **Functional Description:** Fast & seamless connection to WIFI network through BLE|  
 | **APP Used in Video:** Cloud Intelligence|  
@@ -41,9 +41,9 @@
   
 # Category: _Medical Equipment_   
 ### Product Name: WiFi/BLE Temperature Monitor Sensor   :hospital:
-| [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp1.PNG)](http://118.31.62.158/git/media/temp_en.mp4 "video") |   
+| [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp1.PNG)](http://118.31.62.158/git/media/temp_en1.mp4 "video") |   
 | -------------- | 
-| 📺  [Video](http://118.31.62.158/git/media/temp_en.mp4 "video") | 
+| 📺  [Video](http://118.31.62.158/git/media/temp_en1.mp4 "video") | 
 | **Features:** Ultra low power, Low cost, Small size, continuous connection to AP for low latency, total solution along with iOS/Android App and cloud dashboard management features|  
 | **Cloud:** Alibaba Cloud, AWS Cloud, Private Cloud| 
 | **Life Cycle:** Reporting temperature data every 20 seconds, expected battery life of about 25 days with CR2032 coin cell battery | 
