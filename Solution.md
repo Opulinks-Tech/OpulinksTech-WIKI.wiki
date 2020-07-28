@@ -12,7 +12,7 @@
 > 演示如何利用手机APP来控制OPL1000，经由蓝芽完整的连接WIFI AP
  * [OPL1000蓝牙配网工程演示](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP)
  * [OPL1000蓝牙配网工程源码](https://github.com/Opulinks-Tech/OPL1000A2-Iot-Solution/tree/master/Example/blewifi) 
- * [[文檔] OPL1000设定蓝牙配网及蓝牙OTA操作说明](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_UG1-15-1.pdf)   
+ * [[文檔] OPL1000设定蓝牙配网及蓝牙OTA操作说明](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_UG1-15-2.pdf)   
  * [[下载] OPL1000蓝牙配网Andriod应用程序](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app.apk)
  * [[下载] OPL1000蓝牙配网Andriod应用程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app_src.7z)
  * [[下载] OPL1000蓝牙配网IOS应用程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_ios_app_src.zip)
