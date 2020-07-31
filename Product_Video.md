@@ -75,10 +75,11 @@
 | **影片使用APP:** 云智能|  
 ---  
   
-### 产品名称: BLE HID(Human Interface Device) 
+### 产品名称: 蓝芽 HID(**H**uman **I**nterface **D**evice) 
 | ![HID](https://github.com/patty-kuo/WIKI_test/blob/master/HID1.PNG) |   
 | -------------- |  
 | **特色:** 靠近自动联机；远离自动断线、白名单内一上电立即连接|  
 | **云方案:** 目前客户产品支持私有云| 
 | **功能描述:** 类似钥匙的概念，当人离开摩托车一定距离，摩托车会自动加锁 ;当人（带着手机）靠近后解锁|     
 | **影片使用APP:** 云车智行| 
+---
