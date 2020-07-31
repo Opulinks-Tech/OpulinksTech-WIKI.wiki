@@ -75,7 +75,7 @@
 | **影片使用APP:** 云智能|  
 ---  
   
-### 产品名称: HID 
+### 产品名称: 超距离回连 
 | ![HID](https://github.com/patty-kuo/WIKI_test/blob/master/HID1.PNG) |   
 | -------------- |  
 | **特色:** 靠近自动联机；远离自动断线、白名单内一上电立即连接|  
