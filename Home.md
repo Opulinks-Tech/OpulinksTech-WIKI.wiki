@@ -45,6 +45,10 @@
 * 地址: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA  
 ![location](https://github.com/patty-kuo/WIKI_test/blob/master/global.PNG)  
 
+# 新闻  
+* **旺凌科技获得阿里云IOT技术认证**  
+![Ali](https://github.com/patty-kuo/WIKI_test/blob/master/%E9%98%BF%E9%87%8C%E9%9B%B2%E8%AA%8D%E8%AD%89.PNG)
+
 # 更多
 * wiki主页：https://github.com/Opulinks-Tech/opulinkstech-wiki/wiki  
 * OPL1000芯片数据手册：https://github.com/Opulinks-Tech/Document/raw/master/DataSheet/OPL1000-DS-NonNDA.pdf 
