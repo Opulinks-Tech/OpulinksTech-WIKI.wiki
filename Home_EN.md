@@ -46,6 +46,10 @@ To integrate fragmented requirements in IoT market and to enrich more applicatio
 * Address: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA  
 
 ![location](https://github.com/patty-kuo/WIKI_test/blob/master/global.PNG)    
+  
+# News  
+* **Opulinks Technology obtained Alibaba Cloud IOT technology certification**  
+![Ali](https://github.com/patty-kuo/WIKI_test/blob/master/%E9%98%BF%E9%87%8C%E9%9B%B2%E8%AA%8D%E8%AD%89.PNG)  
 
 # More
 * wiki：https://github.com/Opulinks-Tech/opulinkstech-wiki/wiki/Home_EN  
