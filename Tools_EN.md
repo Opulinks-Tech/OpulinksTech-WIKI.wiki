@@ -27,4 +27,15 @@
 ## OPL1000 MP Calibration Tool 
  * [Base on Android APP](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/Calibration_Tool) 
   
+## OBWAPP APP Download
+ * [[Doc] OPL1000 BLE setup network user guide](https://github.com/Opulinks-Tech/Document/raw/master/SDK/en/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_ENG.pdf)   
+>Android
+ * [[Download] OPL1000 BLE config AP by Andriod apk](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app.apk)
+ * [[Download] OPL1000 BLE config AP use Andriod source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app_src.7z)  
+>WeChat  
+ * [[Download] OPL1000 BLE config AP use WeChat source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z)    
+>IOS  
+ * Please search "Opulinks" in APP Store   
+![OpulinsAPP_IOS](https://github.com/patty-kuo/WIKI_test/blob/master/app.PNG)  
+
 ---
