@@ -37,6 +37,6 @@
  * [[下载] OPL1000蓝牙配网微信小程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z)  
 >IOS
  * 请手机上直接在APP Store搜寻” **Opulinks** ”下载即可  
-![OpulinsAPP_IOS](https://github.com/patty-kuo/WIKI_test/blob/master/OpulinksAPP_IOS.PNG)
+![OpulinsAPP_IOS](https://github.com/patty-kuo/WIKI_test/blob/master/app_IOS.PNG)
 
 ---
