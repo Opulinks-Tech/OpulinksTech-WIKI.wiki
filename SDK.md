@@ -6,7 +6,7 @@
 
 | **链接**                                           | 版本 | 釋出日期 |**适用**              | 
 | ---------------------------------------------------| :-----:| :------:|---------------|
-| https://github.com/Opulinks-Tech/OPL1000A2-SDK     | v19.2 | 2020/6/23 | ![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png) |
+| https://github.com/Opulinks-Tech/OPL1000A2-SDK     | v19.3 | 2020/8/6 | ![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png) |
   
   
 ## OPL1000 SDK示例工程演示
