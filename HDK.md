@@ -5,10 +5,8 @@
 
 ## HDK模块方案  ![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png)
 * OPL1000/OPL1200系列模块組合表  👉 [前往](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module)  
-* OPL1200 模块  👉 [下载](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/Module/OPL1200_External.rar)  
-* OPL1200 球泡灯通用模组  👉 [TBD]  
-  
-  
+    
+    
 * [[文檔] OPL1000 HDK开发指南](https://github.com/Opulinks-Tech/Document/raw/master/HDK/OPL1000-HDK-Development-Guide_UG1-01-1.1.pdf)  
       
 ---
