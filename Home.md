@@ -51,8 +51,6 @@
 
 # 更多
 * wiki主页：https://github.com/Opulinks-Tech/opulinkstech-wiki/wiki  
-* OPL1000芯片数据手册：https://github.com/Opulinks-Tech/Document/raw/master/DataSheet/OPL1000-DS-NonNDA.pdf 
-* OPL1200芯片数据手册：https://github.com/Opulinks-Tech/Document/raw/master/DataSheet/OPL1200-DataSheet-NonNDA_DS0-01-1.1.pdf
 * 硬件参考设计介绍：https://github.com/Opulinks-Tech/OPL1000-HDK
 * 硬件模块资料：https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module
 * 文档资料下载：https://github.com/Opulinks-Tech/Document 
