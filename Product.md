@@ -19,7 +19,7 @@
     - 直流模拟输入   
 ![OPL1000_pin](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_pin.PNG)  
   
-📓 [[文檔] OPL1000-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/raw/master/DataSheet/OPL1000-DataSheet-NonNDA_DS0-04-1.pdf)  
+📓 [[文檔] OPL1000-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/raw/master/DataSheet/OPL1000-DataSheet-NonNDA_DS0-04-1.1.pdf)  
   
 --- 
 ### OPL1200
