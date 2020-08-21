@@ -41,7 +41,7 @@
   
 # 类别: _医疗_   
 ### 产品名称: WIFI 智能体温贴  :hospital:
-| [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp1.PNG)](http://118.31.62.158/git/media/tempsensor.mp4 "video") |   
+| [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/tempsensor.PNG)](http://118.31.62.158/git/media/tempsensor.mp4 "video") |   
 | -------------- | 
 | 📺  [视频演示](http://118.31.62.158/git/media/tempsensor.mp4 "video") | 
 | **特色:** 低功耗、低成本、体积小、WiFi长时间连接、可搭配云方案及后台管理|  
