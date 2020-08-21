@@ -41,7 +41,7 @@
   
 # Category: _Medical Equipment_   
 ### Product Name: WiFi/BLE Temperature Monitor Sensor   :hospital:
-| [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/temp1.PNG)](http://118.31.62.158/git/media/temp_en2.mp4 "video") |   
+| [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/tempsensor.PNG)](http://118.31.62.158/git/media/temp_en2.mp4 "video") |   
 | -------------- | 
 | 📺  [Video](http://118.31.62.158/git/media/temp_en2.mp4 "video") | 
 | **Features:** Ultra low power, Low cost, Small size, continuous connection to AP for low latency, total solution along with iOS/Android App and cloud dashboard management features|  
