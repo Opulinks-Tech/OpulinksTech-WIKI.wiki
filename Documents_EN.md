@@ -54,4 +54,6 @@
 * [System-initialization-brief-introduction](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/en/OPL1000-system-initialization-brief-introduction_ENG.pdf) 
 * [[ZH] OPL1000-WIFI-BLE-MAC-Address-User-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/zh_CN/OPL1000-WIFI-BLE-MAC-Address-User-Guide.pdf) 
 * [[ZH] Add-GATT-Service-User-Guide](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/Add-GATT-Service-User-Guide_UG1-14-01.pdf) 
+*[[ZH]FCC/CE-Certification-Command-User-Guide_UG1-17-1](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/FCC-Certification-Command-User-Guide_UG1-17-1.pdf)
+
 ---
