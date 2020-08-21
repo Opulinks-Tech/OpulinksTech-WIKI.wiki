@@ -51,4 +51,5 @@
 * [OPL1000系统初始化说明](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-system-initialization-brief-introduction.pdf)  
 * [OPL1000 MAC地址设定方法](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-WIFI-BLE-MAC-Address-User-Guide.pdf)  
 * [新增GATT Service说明文档](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/Add-GATT-Service-User-Guide_UG1-14-01.pdf)
+* [FCC/CE认证样品-流程说明](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/FCC-Certification-Command-User-Guide_UG1-17-1.pdf)
 ---
