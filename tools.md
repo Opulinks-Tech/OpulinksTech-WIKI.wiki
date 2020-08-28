@@ -29,14 +29,15 @@
 
 
 ## OWBAPP 下载
- * [[文檔] OPL1000设定蓝牙配网及蓝牙OTA操作说明](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_UG1-15-2.pdf) 
-> Android  
- * [[下载] OPL1000蓝牙配网Andriod应用程序](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app.apk)  
- * [[下载] OPL1000蓝牙配网Andriod应用程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app_src.7z)  
+ * [[文檔] OPL1000设定蓝牙配网及蓝牙OTA操作说明](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_UG1-15-2.pdf)   
 >WeChat  
  * [[下载] OPL1000蓝牙配网微信小程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z)  
+> Android   
+ * [[下载] OPL1000蓝牙配网Andriod应用程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app_src.7z) 
+ * 请直接在手机Google Play上搜寻” **Opulinks** ”下载即可  
+![OpulinsAPP_Android](https://github.com/patty-kuo/WIKI_test/blob/master/app_Android.PNG)  
 >IOS
- * 请手机上直接在APP Store搜寻” **Opulinks** ”下载即可  
+ * 请直接在手机APP Store上搜寻” **Opulinks** ”下载即可  
 ![OpulinsAPP_IOS](https://github.com/patty-kuo/WIKI_test/blob/master/app.PNG)
 
 ---
