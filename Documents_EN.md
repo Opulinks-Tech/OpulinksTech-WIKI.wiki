@@ -15,7 +15,7 @@
 ## Seamless BLE Assisted WiFi AP Config
 * [WIFI-BLE-API-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/zh_CN/OPL1000-WIFI-BLE-API-guide.pdf) 
 * [BLEWIFI-Application-Dev-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/en/OPL1000-BLEWIFI-Application-Dev-Guide_ENG.pdf)  
-* [Demo-BLE-setup-network-and-BLE-OTA-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_ENG.pdf) 
+* [Demo-BLE-setup-network-and-BLE-OTA-guide](https://github.com/Opulinks-Tech/Document/raw/master/SDK/en/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_UG0-15-2_ENG.pdf) 
 
 ## IOP Report
 * [ [ZH] WIFI-Router-Interoperabitily-List](https://github.com/Opulinks-Tech/Document/raw/master/Report/IOP_Report/OPL1000-WIFI-Router-Interoperabitily-List.pdf) 
