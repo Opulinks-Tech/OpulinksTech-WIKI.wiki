@@ -33,7 +33,7 @@
 ## Power Saving/ Power Consumption
 * [Daptive-DTIM-Solution-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/en/OPL1000-Adaptive-DTIM-Solution-Guide_ENG.pdf) 
 * [Power-Consumption-Measurement-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/en/OPL1000-Power-Consumption-Measurement-Guide_ENG.pdf) 
-* [Power-Saving-Introduction](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/en/OPL1000-Power-Saving-Introduction_ENG.pdf) 
+* [Power-Saving-Introduction](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/en/OPL1000-Power-Saving-Introduction_ENG_UG0-19-1.pdf) 
 
 ## RF Testing
 * [RF-Testing-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/en/OPL1000-RF-Testing-Guide_ENG.pdf) 
