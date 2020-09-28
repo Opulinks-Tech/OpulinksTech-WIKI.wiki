@@ -18,6 +18,9 @@
 ## IOP 互联互通性测试报告
 * [WIFI联通性测试报告](https://github.com/Opulinks-Tech/Document/raw/master/Report/IOP_Report/OPL1000-WIFI-Router-Interoperabitily-List.pdf) 
 * [BLE联通性测试报告](https://github.com/Opulinks-Tech/Document/raw/master/Report/IOP_Report/OPL1000-BLE-Interoperability-List.pdf)  
+  
+## HID测试报告
+* [HID测试报告](https://github.com/Opulinks-Tech/Document/raw/master/Report/HID_Report/HID-Report_RE1-02-1.pdf)
 
 ## 外设类应用
 * [PWM端口配置和应用指南](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-peripheral-PWM-application-notes.pdf) 
