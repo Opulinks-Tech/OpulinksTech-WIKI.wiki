@@ -29,7 +29,7 @@
 
 
 ## OWBAPP 下载
- * [[文檔] OPL1000设定蓝牙配网及蓝牙OTA操作说明](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_UG1-15-2.pdf)   
+ * [[文檔] OPL1000设定蓝牙配网及蓝牙OTA操作说明](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_UG1-15-3.pdf)   
 >WeChat  
  * [[下载] OPL1000蓝牙配网微信小程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z)  
 > Android   
