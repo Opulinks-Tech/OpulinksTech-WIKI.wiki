@@ -8,7 +8,7 @@
  * [CP210x串口驱动程序](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/CP210x_Windows_Drivers) 
 
 ## OPL1000 固件打包和下载工具
- * [[文檔] 固件打包和下载工具说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/zh_CN/OPL1000-patch-download-tool-user-guide_UG1-05-1.pdf)  
+ * [[文檔] 固件打包和下载工具说明](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-patch-download-tool-user-guide_UG1-05-1.pdf)  
  * [网页版使用说明文档](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Tool/Download/OPL1000-patch-download-tool-user-guide.mht) 
  * [[下载] Win10 版本](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Tool/Download/download_RELEASE.exe) 
  * [[下载] WinXP 版本](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Tool/Download/download_RELEASE_XP.exe) 
