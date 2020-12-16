@@ -6,8 +6,9 @@
 
 | **链接**                                           | 版本 | 釋出日期 |**适用**              | 
 | ---------------------------------------------------| :-----:| :------:|---------------|
-| https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/MP2.020.3  | v20.3 | 2020/12/04 | ![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png) |
+| [下载点](https://github.com/Opulinks-Tech/OPL1000A2-SDK/archive/MP2.020.3)  | v20.3 | 2020/12/04 | ![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png) |
   
+[SDK目录链接](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/MP2.020.3)   
   
 ## OPL1000 SDK示例工程演示
 **OPL1000电流测量**  
