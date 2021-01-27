@@ -54,5 +54,6 @@
 * [OPL1000系统初始化说明](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-system-initialization-brief-introduction.pdf)  
 * [OPL1000 MAC地址设定方法](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-WIFI-BLE-MAC-Address-User-Guide.pdf)  
 * [新增GATT Service说明文档](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/Add-GATT-Service-User-Guide_UG1-14-01.pdf)
-* [FCC/CE/SRRC认证样品-流程说明](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/FCC-CE-SRRC_Certification_User_Guide_UG1-18-1.pdf)
+* [FCC/CE/SRRC认证样品-流程说明](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/FCC-CE-SRRC_Certification_User_Guide_UG1-18-1.pdf)  
+* [旺凌产品开发必要遵守事项](https://github.com/Opulinks-Tech/OPL1000-HDK/blob/master/%E6%97%BA%E5%87%8C%E4%BA%A7%E5%93%81%E5%BC%80%E5%8F%91%E5%BF%85%E8%A6%81%E9%81%B5%E5%AE%88%E4%BA%8B%E9%A1%B9.pdf)
 ---
