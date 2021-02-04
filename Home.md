@@ -47,8 +47,12 @@
 ![location](https://github.com/patty-kuo/WIKI_test/blob/master/global.PNG)  
 
 # 新闻  
+* 旺凌(OPL1000) Wi-Fi联盟认证书[【链结】](https://www.wi-fi.org/zh-hant/content/search-page?keys=opulinks)  
+* 旺凌(OPL1000/ OPL1200)BQB认证信息[【链结】](https://launchstudio.bluetooth.com/ListingDetails/94084)
 * **旺凌科技获得阿里云IOT技术认证**  
 ![Ali](https://github.com/patty-kuo/WIKI_test/blob/master/%E9%98%BF%E9%87%8C%E9%9B%B2%E8%AA%8D%E8%AD%89.PNG)
+  
+
 
 # 更多
 * wiki主页：https://github.com/Opulinks-Tech/opulinkstech-wiki/wiki  
