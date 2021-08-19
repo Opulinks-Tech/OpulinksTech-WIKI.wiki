@@ -30,7 +30,7 @@
 
 ## Tool User Guide
 * [Patch-download-tool-user-guide](https://github.com/Opulinks-Tech/Document/blob/master/SDK/en/OPL1000-patch-download-tool-user-guide_ENG.pdf) 
-* [Pinmux-tool-user-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/en/OPL1000-pinmux-tool-user-guide_ENG.pdf) 
+* [Pinmux-tool-user-guide](https://github.com/Opulinks-Tech/Document/blob/master/SDK/en/OPL1000-pinmux-tool-user-guide_ENG.pdf) 
 
 
 ## Power Saving/ Power Consumption
