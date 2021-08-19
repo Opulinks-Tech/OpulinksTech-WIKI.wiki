@@ -6,7 +6,7 @@
 
 ## Getting Start Guide
 
-* [DEVKIT-getting-start-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/en/OPL1000-DEVKIT-getting-start-guide_ENG.pdf) 
+* [DEVKIT-getting-start-guide](https://github.com/Opulinks-Tech/Document/blob/master/SDK/en/OPL1000-DEVKIT-getting-start-guide_ENG.pdf) 
 * [SDK-getting-start-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/en/OPL1000-SDK-getting-start-guide_ENG.pdf) 
 
 ## SDK Development
