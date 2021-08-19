@@ -10,7 +10,7 @@
 * [SDK-getting-start-guide](https://github.com/Opulinks-Tech/Document/blob/master/SDK/en/OPL1000-SDK-getting-start-guide_ENG.pdf) 
 
 ## SDK Development
-* [SDK-Development-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/en/OPL1000-SDK-Development-guide_ENG.pdf) 
+* [SDK-Development-guide](https://github.com/Opulinks-Tech/Document/blob/master/SDK/en/OPL1000-SDK-Development-guide_ENG.pdf) 
 
 ## Seamless BLE Assisted WiFi AP Config
 * [WIFI-BLE-API-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/zh_CN/OPL1000-WIFI-BLE-API-guide.pdf) 
