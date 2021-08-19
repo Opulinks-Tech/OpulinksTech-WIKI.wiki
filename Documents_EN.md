@@ -26,7 +26,7 @@
 
 ## Peripheral Application
 * [[ZH] peripheral-PWM-application-notes](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-peripheral-PWM-application-notes.pdf) 
-* [AT-UART-Switch-Command](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/en/OPL1000-AT-UART-Switch-Command_ENG.pdf) 
+* [AT-UART-Switch-Command](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-AT-UART-Switch-Command.pdf) 
 
 ## Tool User Guide
 * [Patch-download-tool-user-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/en/OPL1000-patch-download-tool-user-guide_ENG.pdf) 
