@@ -51,7 +51,7 @@
 * [[ZH] aws-transparent-transmission-application-guide](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-aws-transparent-transmission-application-guide_UG1-07-1.pdf)  
 
 ## Flash
-* [[ZH] Flash-User-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/zh_CN/OPL1000-Flash-User-Guide.pdf) 
+* [[ZH] Flash-User-Guide](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-Flash-User-Guide.pdf) 
 
 ## Others  
 * [IOT-Application-Framework-User-Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/en/OPL1000-IOT-Application-Framework-User-Guide_ENG.pdf) 
