@@ -47,7 +47,7 @@
 
 ## OPL1000 As A Transport Channel 
 * [[ZH] OPL1000透传应用指导文档](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-%E9%80%8F%E4%BC%A0%E5%BA%94%E7%94%A8%E6%8C%87%E5%AF%BC%E6%96%87%E4%BB%B6.pdf) 
-* [[ZH] Ali-transparent-transmission-application-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/zh_CN/OPL1000-Ali-transparent-transmission-application-guide_UG1-06-1.pdf)
+* [[ZH] Ali-transparent-transmission-application-guide](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL1000-Ali-transparent-transmission-application-guide_UG1-06-1.2.pdf)
 * [[ZH] aws-transparent-transmission-application-guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Doc/zh_CN/OPL1000-aws-transparent-transmission-application-guide_UG0-07-1.pdf)  
 
 ## Flash
