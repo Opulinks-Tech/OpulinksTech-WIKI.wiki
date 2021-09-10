@@ -6,7 +6,7 @@
   
 | **Link**                                           | Version | Release Date | **Application** |
 | ---------------------------------------------------|:---------:|:-------------:| ---------------------|
-| [download](http://118.31.62.158/git/webdata/zip/OPL1000A2-SDK.zip) | v20.2 | 2020/9/30 |![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png) |
+| [download](http://118.31.62.158/git/webdata/zip/OPL1000A2-SDK.zip) | MP 2.21.002 | 2021/07/27 |![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png) |
   
 
 ## OPL1000 SDK Demo 
