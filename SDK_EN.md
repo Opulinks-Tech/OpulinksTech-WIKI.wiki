@@ -6,7 +6,7 @@
   
 | **Link**                                           | Version | Release Date | **Application** |
 | ---------------------------------------------------|:---------:|:-------------:| ---------------------|
-| https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/MP2.020 | v20.2 | 2020/9/30 |![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png) |
+| [download](http://118.31.62.158/git/webdata/zip/OPL1000A2-SDK.zip) | v20.2 | 2020/9/30 |![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png) |
   
 
 ## OPL1000 SDK Demo 
