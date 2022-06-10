@@ -9,7 +9,7 @@
     
 | **下载链接**                                         | 版本 | 釋出日期 |**适用**              | 
 | ---------------------------------------------------| :-----:| :------:|---------------|
-| [**[[下载点](http://118.31.62.158/git/webdata/zip/OPL1000A2-SDK.zip)]**] | MP 2.21.002 | 2021/07/27 | ![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png) |
+| [**[[下载点](https://github.com/Opulinks-Tech/OPL1000A2-SDK)]**] | MP 2.21.004 | 2022/06/10 | ![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png) |
   
 
 ## OPL1000 SDK示例工程演示
