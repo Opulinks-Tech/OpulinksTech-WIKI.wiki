@@ -6,8 +6,7 @@
   
 | **Link**                                           | Version | Release Date | **Application** |
 | ---------------------------------------------------|:---------:|:-------------:| ---------------------|
-| [**[[下载点](https://github.com/Opulinks-Tech/OPL1000A2-SDK)]**] | MP 2.21.004 | 2022/03/29 | [OPL1000] [OPL1200] |
-| [**[[下载点](https://github.com/Opulinks-Tech/OPL1000A3-SDK)]**] | MP 003 | 2022/04/28 | [OPL1600] [OPL1800] |  
+| [download](http://118.31.62.158/git/webdata/zip/OPL1000A2-SDK.zip) | MP 2.21.002 | 2021/07/27 |![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png) |
 
 ## OPL1000 SDK Demo 
 > OPL1000 Current Measure
