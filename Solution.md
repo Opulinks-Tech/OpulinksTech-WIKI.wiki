@@ -10,7 +10,7 @@
   
 
 ## 简介
-QuickDEV软件框架(QuickDEV framework)于SDK之上提供了增强型的中介层软件，以及可产品化的应用层参考代码，用于协助产品项目的快速开发。
+QuickDEV软件框架(QuickDEV framework)于SDK之上提供了增强型的中介层软件，以及可产品化的应用层参考代码，用于协助产品项目的快速开发。Opulinks OPL2500及后续系列芯片，将全面使用QuickDEV framework于开发产品。
 
 下图为Opulinks的软件架构，其中包含QuickDEV软件框架以及Opulinks软件开发包(Tritium SDK)。
 
