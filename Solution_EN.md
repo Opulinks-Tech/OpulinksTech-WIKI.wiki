@@ -11,7 +11,7 @@
 | User guide | |[OPL1600][OPL1800][OPL2500]  |
 
 ## Introduction
-QuickDev framework is designed to provide enhanced SDK middleware and product ready application reference codes to help developer for fast development.
+QuickDev framework is designed to provide enhanced SDK middleware and product ready application reference codes to help developer for fast development.  For Opulinks OPL2500 and after series, IoT product development should apply QuickDEV framework.
 
 Below diagram is the whole Opulinks provided software architecture combined with QuickDev framework and Opulinks Tritium SDK.
 
