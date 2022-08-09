@@ -7,8 +7,8 @@
 
 |  **Type**                                          | **Link**              | **Apply to**            | 
 | ---------------------------------------------------| ---------------------|---------------------|
-| Source link| |[OPL1600][OPL1800][OPL2500]  |
-| User guide | |[OPL1600][OPL1800][OPL2500]  |
+| Source link|https://github.com/Opulinks-Tech/QuickDev-Framework |[OPL1600][OPL1800][OPL2500]  |
+| User guide | https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/ |[OPL1600][OPL1800][OPL2500]  |
 
 ## Introduction
 QuickDev framework is designed to provide enhanced SDK middleware and product ready application reference codes to help developer for fast development.  For Opulinks OPL2500 and after series, IoT product development should apply QuickDEV framework.
@@ -30,8 +30,8 @@ Below diagram is the whole Opulinks provided software architecture combined with
 ## Seamless BLE Assisted WiFi AP Config
 
 
- * [OPL2500 qd_app example]
- * [OPL2500 qd_app source code] 
+ * [OPL2500 WiFi provision via BLE demo](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/wifi_provision_via_ble/)
+ * [OPL2500 WiFi provision via BLE source code](https://github.com/Opulinks-Tech/QuickDev-Framework/tree/main/examples/start_up/qd_app)
  * [[Download] OPL2500 QuickDEV applicaiton use Andriod source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app_src.7z)
  * [[Download] OPL2500 QuickDEV applicaiton use IOS source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_ios_app_src.zip)
  * [[Download] OPL2500 QuickDEV applicaiton use WeChat source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z)  
