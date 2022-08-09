@@ -18,7 +18,7 @@
     - 完整的硬件安全加密引擎 
     - 直流模拟输入   
     - 基于OPL2500芯片上，内置flash
-![OPL2500_pin](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500_pin.JPG) 
+![OPL2500_pin](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500_pin.1.png) 
   
  ## OPL1000系列  
 ### OPL1000
