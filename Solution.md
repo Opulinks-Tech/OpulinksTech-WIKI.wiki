@@ -5,8 +5,8 @@
 # Opulinks 快速开发框架包解决方案
 |                                            | **链接**              | **适用**            | 
 | ---------------------------------------------------| ---------------------|---------------------|
-| 源代码 | |[OPL1600][OPL1800][OPL2500]  |
-| 用户指南 | |[OPL1600][OPL1800][OPL2500]  |
+| 源代码 | https://github.com/Opulinks-Tech/QuickDev-Framework |[OPL1600][OPL1800][OPL2500]  |
+| 用户指南 | https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/ |[OPL1600][OPL1800][OPL2500]  |
   
 
 ## 简介
