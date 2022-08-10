@@ -5,8 +5,8 @@
 # Opulinks 快速开发框架包解决方案
 |                                            | **链接**              | **适用**            | 
 | ---------------------------------------------------| ---------------------|---------------------|
-| 源代码 | https://github.com/Opulinks-Tech/QuickDev-Framework |[OPL1600][OPL1800][OPL2500]  |
-| 用户指南 | https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/ |[OPL1600][OPL1800][OPL2500]  |
+| 源代码 | https://github.com/Opulinks-Tech/QuickDev-Framework |![OPL1600](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL1600%20icon_3.4.png) ![OPL1800](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL1800%20icon_3.4.png) ![OPL2500](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500%20icon_3.4.png)  |
+| 用户指南 | https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/ |![OPL1600](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL1600%20icon_3.4.png) ![OPL1800](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL1800%20icon_3.4.png) ![OPL2500](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500%20icon_3.4.png)  |
   
 
 ## 简介
