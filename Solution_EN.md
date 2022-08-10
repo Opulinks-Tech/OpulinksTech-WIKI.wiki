@@ -7,8 +7,8 @@
 
 |  **Type**                                          | **Link**              | **Apply to**            | 
 | ---------------------------------------------------| ---------------------|---------------------|
-| Source link|https://github.com/Opulinks-Tech/QuickDev-Framework |[OPL1600][OPL1800][OPL2500]  |
-| User guide | https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/ |[OPL1600][OPL1800][OPL2500]  |
+| Source link|https://github.com/Opulinks-Tech/QuickDev-Framework |![OPL1600](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL1600%20icon_3.4.png) ![OPL1800](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL1800%20icon_3.4.png) ![OPL2500](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500%20icon_3.4.png)  |
+| User guide | https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/ |![OPL1600](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL1600%20icon_3.4.png) ![OPL1800](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL1800%20icon_3.4.png) ![OPL2500](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500%20icon_3.4.png)  |
 
 ## Introduction
 QuickDev framework is designed to provide enhanced SDK middleware and product ready application reference codes to help developer for fast development.  For Opulinks OPL2500 and after series, IoT product development should apply QuickDEV framework.
