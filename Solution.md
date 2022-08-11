@@ -34,14 +34,14 @@ QuickDEV软件框架(QuickDEV framework)于SDK之上提供了增强型的中介�
  * [[下载] OPL2500蓝牙配网IOS应用程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_ios_app_src.zip)
  * [[下载] OPL2500蓝牙配网微信小程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z) 
 
-# 傳統IoT解決方案
+# 傳統IoT解決方案 (OPL1000/ OPL1200系列產品)
 
 | **链接**                                           | **适用**              | 
 | ---------------------------------------------------| ---------------------|
 | https://github.com/Opulinks-Tech/OPL1000A2-Iot-Solution |![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_icon2.png) |
   
 
-## OPL1000蓝牙配网  
+## OPL1000系列蓝牙配网  
 > 演示如何利用手机APP来控制OPL1000，经由蓝芽完整的连接WIFI AP
  * [OPL1000蓝牙配网工程演示](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/BLE_Config_AP)
  * [OPL1000蓝牙配网范例源码](https://github.com/Opulinks-Tech/OPL1000A2-Iot-Solution/tree/master/Example/blewifi) 
