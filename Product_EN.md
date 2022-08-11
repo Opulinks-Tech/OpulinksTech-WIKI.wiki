@@ -7,6 +7,21 @@
 [【OPL1000】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1000_en) | [【OPL1200】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1200_en) | 【OPL2500】  
   
  ## SoC Introduction 
+### OPL2500
+    - Wi-Fi 11ax up to 86Mbps
+    - BT 5.2LE + 2Mbps data rate
+    - Outstanding RF performance
+    - Ultra low power
+    - Dual ARM Cortex M0 / M4
+    - Extensive peripherals
+    - Integrated PMU
+    - Complete hardware security crypto engine
+    - DC analog inputs 
+    - Based on OPL2500 SoC with built-in flash
+  
+![OPL2500_pin](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500_pin.2.png)   
+
+ 
 ### OPL1000
     - Wi-Fi 11b up to 11Mbps
     - BT 5.0LE + 2Mbps data rate
