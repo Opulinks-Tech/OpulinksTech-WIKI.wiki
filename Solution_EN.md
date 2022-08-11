@@ -36,7 +36,7 @@ Below diagram is the whole Opulinks provided software architecture combined with
  * [[Download] OPL2500 QuickDEV applicaiton use IOS source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_ios_app_src.zip)
  * [[Download] OPL2500 QuickDEV applicaiton use WeChat source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z)  
 
-# Legacy IoT Solution
+# Legacy IoT Solution (OPL1000/OPL1200 series)
 
 | **Link**                                           | **Application**              | 
 | ---------------------------------------------------| ---------------------|
