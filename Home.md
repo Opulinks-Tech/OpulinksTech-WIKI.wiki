@@ -18,7 +18,10 @@
 * 2017.08 - 在深圳注册成立Opulinks深圳分公司
 
 # 主要产品
-![OPL1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_S.PNG)  
+![OPL2500](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500_IC1.0.png) 
+:link:OPL2500 WIFI/BLE双模低功耗芯片【网页介紹】 | 【产品设计介紹】
+
+![OPL1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_S.PNG) 
 :link:OPL1000 WIFI/BLE双模低功耗芯片[【网页介紹】](https://opulinks.com/zh/products/) | [【产品设计介紹】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product) 
 
 # 公司亮点
