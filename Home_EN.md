@@ -19,6 +19,9 @@ Founded in 2015, Opulink is a fabless IC design company focusing on multi-mode w
 * 2017.08 - Opulinks incorporated in ShenZhen, China
 
 # Main Product
+![OPL2500](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500_IC1.0.png)
+* OPL2500 WIFI/BLE combo-chip in a system 
+
 ![OPL1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_S.PNG)
 * [OPL1000 WIFI/BLE combo-chip in a system](https://opulinks.com/products/)  
 
