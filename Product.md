@@ -42,7 +42,6 @@
   
 📓 [[Doc] OPL1200-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/raw/master/DataSheet/OPL1200-DataSheet-NonNDA_DS0-01-1.2.pdf)  
 
-OPL1000系列詳細介紹  
-:point_right:[【OPL1000】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1000) | [【OPL1200】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1200)  
+ 
  
 ---
