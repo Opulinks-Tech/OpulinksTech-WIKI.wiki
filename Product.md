@@ -20,7 +20,7 @@
     - 基于OPL2500芯片上，内置flash
 ![OPL2500_pin](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500_pin.2.png)  
 
-📓 [[文檔] OPL2500-DataSheet-NonNDA]
+📓 [[文檔] OPL2500-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/blob/master/DataSheet/OPL2500-Non-NDA-%20DS0-v1.2.pdf)
   
  ## OPL1000系列  
 ### OPL1000
