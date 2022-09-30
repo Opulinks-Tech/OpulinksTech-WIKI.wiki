@@ -18,7 +18,9 @@
     - 完整的硬件安全加密引擎 
     - 直流模拟输入   
     - 基于OPL2500芯片上，内置flash
-![OPL2500_pin](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500_pin.2.png)
+![OPL2500_pin](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500_pin.2.png)  
+
+📓 [[文檔] OPL2500-DataSheet-NonNDA]
   
  ## OPL1000系列  
 ### OPL1000
@@ -33,14 +35,14 @@
     - 直流模拟输入   
 ![OPL1000_pin](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_pin.PNG)  
   
-📓 [[文檔] OPL1000-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/raw/master/DataSheet/OPL1000-DataSheet-NonNDA_DS0-04-1.1.pdf)  
+📓 [[文檔] OPL1000-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/blob/master/DataSheet/OPL1000-DataSheet-NonNDA_R11.pdf)  
   
 --- 
 ### OPL1200
     - 基于OPL1000芯片上，内置flash  
 ![OPL1200_pin](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_pin.PNG)  
   
-📓 [[Doc] OPL1200-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/raw/master/DataSheet/OPL1200-DataSheet-NonNDA_DS0-01-1.2.pdf)  
+📓 [[Doc] OPL1200-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/blob/master/DataSheet/OPL1200-DataSheet-NonNDA_Version%201.2.pdf)  
 
  
  
