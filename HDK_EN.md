@@ -6,7 +6,7 @@
       
   
 ## OPL1000/OPL1200 Series HDK Module   ![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL1200%20icon_3.2.png) ![opl1600](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL1600%20icon_3.4.png) ![opl2500](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500%20icon_3.4.png)   
-* OPL2500 Overview      👉 [**Go**]  
+* OPL2500 Overview      👉 [**Go**](https://github.com/Opulinks-Tech/OPL2500A1-HDK)  
 * OPL1600 Overview      👉 [**Go**]
 * OPL1000 Overview      👉 [**Go**](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module)  
 * OPL1200 Module        👉 [**Download**](https://github.com/Opulinks-Tech/OPL1000-HDK/raw/master/Module/OPL1200A2_D566L_EXLDO_V2.rar)  
