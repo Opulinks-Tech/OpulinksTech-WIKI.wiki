@@ -19,7 +19,9 @@
     - DC analog inputs 
     - Based on OPL2500 SoC with built-in flash
   
-![OPL2500_pin](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500_pin.2.png)   
+![OPL2500_pin](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500_pin.2.png)  
+  
+[[Doc] OPL2500-DataSheet-NonNDA]  
 
  
 ### OPL1000
@@ -34,13 +36,13 @@
     - DC analog inputs 
   
 ![OPL1000_pin](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_pin.PNG)   
-📓 [[Doc] OPL1000-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/raw/master/DataSheet/OPL1000-DataSheet-NonNDA_DS0-04-1.1.pdf)  
+📓 [[Doc] OPL1000-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/blob/master/DataSheet/OPL1000-DataSheet-NonNDA_R11.pdf)  
   
 --- 
 ### OPL1200
     - Based on OPL1000 SoC with built-in flash  
 ![OPL1200_pin](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1200_pin.PNG)    
-📓 [[Doc] OPL1200-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/raw/master/DataSheet/OPL1200-DataSheet-NonNDA_DS0-01-1.2.pdf)  
+📓 [[Doc] OPL1200-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/blob/master/DataSheet/OPL1200-DataSheet-NonNDA_Version%201.2.pdf)  
  
 
 ---
