@@ -27,14 +27,30 @@ Below diagram is the whole Opulinks provided software architecture combined with
 * To provide cloud template to adapt public/private cloud.
 * To provide practical usage examples to facilitate developing.
 
-## Seamless BLE Assisted WiFi AP Config
+## Examples
+### Seamless BLE Assisted WiFi AP Config
+* [Example demonstration](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/examples/qd_app_example/#qd-app)
+* [Architecture description](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/wifi_provision_via_ble/)
+* [Source code](https://github.com/Opulinks-Tech/QuickDev-Framework/tree/main/examples/start_up/qd_app)
+* [[Download] OPL2500 QuickDEV applicaiton use Andriod source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app_src.7z)
+* [[Download] OPL2500 QuickDEV applicaiton use IOS source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_ios_app_src.zip)
+* [[Download] OPL2500 QuickDEV applicaiton use WeChat source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z)
 
+### Over The Air firmware update (OTA)
+* Example demonstration
+* Architecture description
+* Source code
 
- * [OPL2500 WiFi provision via BLE demo](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/wifi_provision_via_ble/)
- * [OPL2500 WiFi provision via BLE source code](https://github.com/Opulinks-Tech/QuickDev-Framework/tree/main/examples/start_up/qd_app)
- * [[Download] OPL2500 QuickDEV applicaiton use Andriod source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app_src.7z)
- * [[Download] OPL2500 QuickDEV applicaiton use IOS source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_ios_app_src.zip)
- * [[Download] OPL2500 QuickDEV applicaiton use WeChat source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z)  
+### Power mode and measure the consumption
+* [Configure the power mode](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/project_config/)
+* Consumption measure base on TCP example
+
+### Private/Public cloud protocol
+* [Cloud Template architecture description](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/cloud/#cloud-template)
+* [MQTT example demonstration](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/examples/cloud_example/#mqtt-demo)
+* [MQTT example source code](https://github.com/Opulinks-Tech/QuickDev-Framework/tree/main/examples/cloud/mqtt_demo)
+* [TCP example demonstration](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/examples/cloud_example/#tcp-demo)
+* [TCP example source code](https://github.com/Opulinks-Tech/QuickDev-Framework/tree/main/examples/cloud/tcp_demo)
 
 # Legacy IoT Solution (OPL1000/OPL1200 series)
 
