@@ -26,13 +26,30 @@ QuickDEV软件框架(QuickDEV framework)于SDK之上提供了增强型的中介�
 * 提供IoT云框架，便于开发者界接公有云或私有云
 * 提供IoT实用范例，帮助开发者快速开发
 
-## OPL2500蓝牙配网  
-> 演示如何利用手机APP来控制OPL2500，经由蓝芽完整的连接WIFI AP
- * [OPL2500蓝牙配网工程演示](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/wifi_provision_via_ble/)
- * [OPL2500蓝牙配网范例源码](https://github.com/Opulinks-Tech/QuickDev-Framework/tree/main/examples/start_up/qd_app)
- * [[下载] OPL2500蓝牙配网Andriod应用程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app_src.7z)
- * [[下载] OPL2500蓝牙配网IOS应用程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_ios_app_src.zip)
- * [[下载] OPL2500蓝牙配网微信小程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z) 
+## 工程示例
+### 蓝牙配网
+* [范例演示文件](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/examples/qd_app_example/#qd-app)
+* [工程架构说明文件](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/wifi_provision_via_ble/)
+* [工程源码](https://github.com/Opulinks-Tech/QuickDev-Framework/tree/main/examples/start_up/qd_app)
+* [[下载] OPL2500蓝牙配网Andriod应用程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app_src.7z)
+* [[下载] OPL2500蓝牙配网IOS应用程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_ios_app_src.zip)
+* [[下载] OPL2500蓝牙配网微信小程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z)
+
+### 空中固件更新
+* 范例演示文件
+* 工程架构说明文件
+* 工程源码
+
+### 低功耗模式设置与功耗量测
+* [低功耗模式设置方式文件](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/project_config/)
+* 基于TCP协议量测功耗
+
+### 私有云/公有云导入
+* [Cloud Template架构说明文件](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/cloud/#cloud-template)
+* [MQTT协议范例演示文件](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/examples/cloud_example/#mqtt-demo)
+* [MQTT协议工程源码](https://github.com/Opulinks-Tech/QuickDev-Framework/tree/main/examples/cloud/mqtt_demo)
+* [TCP协议范例演示文件](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/examples/cloud_example/#tcp-demo)
+* [TCP协议工程源码](https://github.com/Opulinks-Tech/QuickDev-Framework/tree/main/examples/cloud/tcp_demo)
 
 # 傳統IoT解決方案 (OPL1000/ OPL1200系列產品)
 
