@@ -4,8 +4,7 @@
     
 ## 基于OPL2500 连接云端的物联网产品参考设计
 > 酷宅云_门磁
-* 基于酷宅云HTTPS协议的传感器类参考设计 **[下载]**
-* 工程源码
+* 基于酷宅云WebSocket协议的传感器类参考设计 **[下载]**
 * [[文檔] 应用开发指南](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS/raw/master/doc/OPL1000-Reference-Sensor-Coolkit-cloud-guide.pdf) 
 
 ## 基于OPL1000 连接云端的物联网产品参考设计
