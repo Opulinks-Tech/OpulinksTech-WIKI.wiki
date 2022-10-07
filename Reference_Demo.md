@@ -2,6 +2,11 @@
 
 [![home_button](https://github.com/patty-kuo/WIKI_test/blob/master/home_button2.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki)  [![product_button](https://github.com/patty-kuo/WIKI_test/blob/master/product_button2.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product)  [![SDK_button](https://github.com/patty-kuo/WIKI_test/blob/master/SDK2.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/SDK)  [![HDK_button](https://github.com/patty-kuo/WIKI_test/blob/master/HDK.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/HDK)  [![doc_button](https://github.com/patty-kuo/WIKI_test/blob/master/doccument_button2.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents)  [![sol_button](https://github.com/patty-kuo/WIKI_test/blob/master/sol.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Solution)  [![demo&ref_button](https://github.com/patty-kuo/WIKI_test/blob/master/ref_button.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/reference_demo)  [![tool_button](https://github.com/patty-kuo/WIKI_test/blob/master/tool_button2.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/tools)  [![video_button](https://github.com/patty-kuo/WIKI_test/blob/master/video_button.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product_Video)  
     
+## 基于OPL2500 连接云端的物联网产品参考设计
+> 酷宅云_门磁
+* 基于酷宅云HTTPS协议的传感器类参考设计 **[下载]**
+* 工程源码
+* [[文檔] 应用开发指南](https://github.com/Opulinks-Tech/OPL1000A2-Sensor-Device-Reference-Code-Coolkit-Cloud-with-HTTPS/raw/master/doc/OPL1000-Reference-Sensor-Coolkit-cloud-guide.pdf) 
 
 ## 基于OPL1000 连接云端的物联网产品参考设计
 > Ali云_门磁
