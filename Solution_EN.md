@@ -29,8 +29,8 @@ Below diagram is the whole Opulinks provided software architecture combined with
 
 ## Examples
 ### Seamless BLE Assisted WiFi AP Config
-* [Example demonstration](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/examples/qd_app_example/#qd-app)
-* [Architecture description](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/wifi_provision_via_ble/)
+* [Example demonstration](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/examples/qd_app_example.html#qd-app)
+* [Architecture description](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/wifi_provision_via_ble.html)
 * [Source code](https://github.com/Opulinks-Tech/QuickDev-Framework/tree/main/examples/start_up/qd_app)
 * [[Download] OPL2500 QuickDEV applicaiton use Andriod source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app_src.7z)
 * [[Download] OPL2500 QuickDEV applicaiton use IOS source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_ios_app_src.zip)
@@ -42,14 +42,14 @@ Below diagram is the whole Opulinks provided software architecture combined with
 * Source code
 
 ### Power mode and measure the consumption
-* [Configure the power mode](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/project_config/)
+* [Configure the power mode](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/project_config.html)
 * Consumption measure base on TCP example
 
 ### Private/Public cloud protocol
-* [Cloud Template architecture description](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/cloud/#cloud-template)
-* [MQTT example demonstration](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/examples/cloud_example/#mqtt-demo)
+* [Cloud Template architecture description](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/cloud.html)
+* [MQTT example demonstration](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/examples/cloud_example.html#mqtt-demo)
 * [MQTT example source code](https://github.com/Opulinks-Tech/QuickDev-Framework/tree/main/examples/cloud/mqtt_demo)
-* [TCP example demonstration](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/examples/cloud_example/#tcp-demo)
+* [TCP example demonstration](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/examples/cloud_example.html#tcp-demo)
 * [TCP example source code](https://github.com/Opulinks-Tech/QuickDev-Framework/tree/main/examples/cloud/tcp_demo)
 
 # Legacy IoT Solution (OPL1000/OPL1200 series)
