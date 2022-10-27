@@ -4,7 +4,7 @@
      
 
 ## HDK模块方案  ![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_icon2.png) ![opl1200](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL1200%20icon_3.2.png) ![opl1600](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL1600%20icon_3.4.png) ![opl2500](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500%20icon_3.4.png)
-* OPL2500最新模块  👉 前往 [前往](https://github.com/Opulinks-Tech/OPL2500A1-HDK)
+* OPL2500最新模块  👉  [前往](https://github.com/Opulinks-Tech/OPL2500A1-HDK)
 * OPL1000/1200/1600最新模块  👉 [前往](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module)  
 * 历史模块組合表 :  👉 [前往](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module/History) 
     
