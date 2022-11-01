@@ -36,13 +36,13 @@ QuickDEV软件框架(QuickDEV framework)于SDK之上提供了增强型的中介�
 * [[下载] OPL2500蓝牙配网微信小程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z)
 
 ### 空中固件更新
-* 范例演示文件
-* 工程架构说明文件
-* 工程源码
+* [范例演示文件](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/examples/ota_example.html#http-ota)
+* [工程架构说明文件](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/ota.html#ota-via-wi-fi)
+* [工程源码](https://github.com/Opulinks-Tech/QuickDev-Framework/tree/main/examples/ota/http_ota)
 
 ### 低功耗模式设置与功耗量测
-* [低功耗模式设置方式文件](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/project_config.html)
-* 基于TCP协议量测功耗
+* [低功耗模式设置方式文件](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/pwr_measure.html#power-mode)
+* [基于TCP协议量测功耗](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/pwr_measure.html#measuring-current-consumption)
 
 ### 私有云/公有云导入
 * [Cloud Template架构说明文件](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/cloud.html)
