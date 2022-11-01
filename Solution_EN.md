@@ -37,13 +37,13 @@ Below diagram is the whole Opulinks provided software architecture combined with
 * [[Download] OPL2500 QuickDEV applicaiton use WeChat source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z)
 
 ### Over The Air firmware update (OTA)
-* Example demonstration
-* Architecture description
-* Source code
+* [Example demonstration](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/examples/ota_example.html#http-ota)
+* [Architecture description](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/ota.html#ota-via-wi-fi)
+* [Source code](https://github.com/Opulinks-Tech/QuickDev-Framework/tree/main/examples/ota/http_ota)
 
 ### Power mode and measure the consumption
-* [Configure the power mode](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/project_config.html)
-* Consumption measure base on TCP example
+* [Configure the power mode](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/pwr_measure.html#power-mode)
+* [Consumption measure base on TCP example](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/pwr_measure.html#measuring-current-consumption)
 
 ### Private/Public cloud protocol
 * [Cloud Template architecture description](https://opulinks-tech.github.io/QuickDev-Framework-User-Guide/application-guide/cloud.html)
