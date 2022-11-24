@@ -8,7 +8,7 @@
  * [CP210x串口驱动程序](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/CP210x_Windows_Drivers) 
 
 ## OPL1000系列/OPL2500 固件打包和下载工具
- * [[文檔] 固件打包和下载工具说明]  
+ * [[文檔] 固件打包和下载工具说明](https://github.com/NetlinkPmTeam/Tools/blob/main/Windows/DownloadTool/OPL2500-patch-download-tool-user-guide_CN_1.0.pdf)
  * [[下载] 固件打包和下载工具](https://github.com/NetlinkPmTeam/Tools/blob/main/Windows/DownloadTool/DownloadTool.zip)
 
 ![DownloadTool](https://github.com/NetlinkPmTeam/Tools/blob/main/Windows/DownloadTool/DownloadTool.png)
