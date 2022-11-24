@@ -18,7 +18,7 @@
  * [[Doc_ZH] User Guide]
  * [[Download] MP Tool](https://github.com/NetlinkPmTeam/WIKI_test/raw/master/Tools/Windows/MPTool/MPTool.zip)
 
-![MPTool](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/Tools/Windows/MPTool/MPTool.png)
+![MPTool](https://github.com/NetlinkPmTeam/Tools/blob/main/Windows/MPTool/MPTool.png)
    
 ## Opulinks Wireless Utilities APP Download
  * [[Doc] OPL1000 series/OPL2500 BLE setup network user guide](https://github.com/Opulinks-Tech/Document/raw/master/SDK/en/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_ENG.pdf)   
