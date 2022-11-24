@@ -9,10 +9,10 @@
  * [CP210x Windows Drivers](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/CP210x_Windows_Drivers) 
 
 ## OPL1000 series/OPL2500 Image Packing and Download Tool for Development
- * [[Doc] User Guide]
- * [[Download] Download Tool](https://github.com/NetlinkPmTeam/WIKI_test/raw/master/Tools/Windows/DownloadTool/DownloadTool.zip) 
+ * [[Doc] User Guide](https://github.com/NetlinkPmTeam/Tools/blob/main/Windows/DownloadTool/OPL2500-patch-download-tool-user-guide_EN_1.0.pdf)
+ * [[Download] Download Tool](https://github.com/NetlinkPmTeam/Tools/blob/main/Windows/DownloadTool/DownloadTool.zip) 
 
-![DownloadTool](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/Tools/Windows/DownloadTool/DownloadTool.png)
+![DownloadTool](https://github.com/NetlinkPmTeam/Tools/blob/main/Windows/DownloadTool/DownloadTool.png)
 
 ## OPL1000 series/OPL2500 Multi-Download Tool for Production Line
  * [[Doc_ZH] User Guide]
