@@ -16,7 +16,7 @@
 
 ## OPL1000 series/OPL2500 Multi-Download Tool for Production Line
  * [[Doc_ZH] User Guide]
- * [[Download] MP Tool](https://github.com/NetlinkPmTeam/WIKI_test/raw/master/Tools/Windows/MPTool/MPTool.zip)
+ * [[Download] MP Tool](https://github.com/NetlinkPmTeam/Tools/blob/main/Windows/MPTool/MPTool.zip)
 
 ![MPTool](https://github.com/NetlinkPmTeam/Tools/blob/main/Windows/MPTool/MPTool.png)
    
