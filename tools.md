@@ -9,7 +9,7 @@
 
 ## OPL1000系列/OPL2500 固件打包和下载工具
  * [[文檔] 固件打包和下载工具说明]  
- * [[下载] 固件打包和下载工具](https://github.com/NetlinkPmTeam/WIKI_test/raw/master/Tools/Windows/DownloadTool/DownloadTool.zip)
+ * [[下载] 固件打包和下载工具](https://github.com/NetlinkPmTeam/Tools/blob/main/Windows/DownloadTool/DownloadTool.zip)
 
 ![DownloadTool](https://github.com/NetlinkPmTeam/Tools/blob/main/Windows/DownloadTool/DownloadTool.png)
 
