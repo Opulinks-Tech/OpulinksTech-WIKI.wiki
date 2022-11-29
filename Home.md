@@ -50,6 +50,7 @@
 ![location](https://github.com/patty-kuo/WIKI_test/blob/master/global.PNG)  
 
 # 新闻  
+* 旺凌(OPL2500) Wi-Fi联盟认证书[【链结】](https://www.wi-fi.org/zh-hant/content/search-page?keys=OPL2500)  
 * 旺凌(OPL1000) Wi-Fi联盟认证书[【链结】](https://www.wi-fi.org/zh-hant/content/search-page?keys=opulinks)  
 * 旺凌(OPL1000/ OPL1200)BQB认证信息[【链结】](https://launchstudio.bluetooth.com/ListingDetails/94084)
 * **旺凌科技获得阿里云IOT技术认证**  
