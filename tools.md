@@ -14,7 +14,7 @@
 ![DownloadTool](https://github.com/NetlinkPmTeam/Tools/blob/main/Windows/DownloadTool/DownloadTool.png)
 
 ## OPL1000系列/OPL2500 量产工具
- * [[文檔] 量产工具使用说明] 
+ * [[文檔] 量产工具使用说明](https://github.com/NetlinkPmTeam/Tools/blob/main/Windows/MPTool/OPL2500-mass-production-tool-user-guide_CN_1.0.pdf)
  * [[下载] 量产工具](https://github.com/NetlinkPmTeam/Tools/blob/main/Windows/MPTool/MPTool.zip)
 
 ![MPTool](https://github.com/NetlinkPmTeam/Tools/blob/main/Windows/MPTool/MPTool.png)
