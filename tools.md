@@ -28,8 +28,6 @@
 >IOS
  * 请直接在手机APP Store上搜寻” **Opulinks** ”下载即可  
 ![OpulinsAPP_IOS](https://github.com/patty-kuo/WIKI_test/blob/master/app.PNG)
->WeChat  
- * [[下载] OPL1000系列/OPL2500 蓝牙配网微信小程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z) 
  
 ## OPL1000系列/OPL2500 量产RF测试工具
  * [基于IQ2010的测试工具](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/RF_Test_Tool/RF_Test_Tool) 
