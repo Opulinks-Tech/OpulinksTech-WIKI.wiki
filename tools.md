@@ -24,7 +24,9 @@
 >Android   
  * 请直接在手机Google Play上搜寻” **Opulinks** ”下载即可  
 ![OpulinsAPP_Android](https://github.com/patty-kuo/WIKI_test/blob/master/app_Android.PNG)  
- * [[下载] OPL1000系列/OPL2500 电流功耗量测安卓测试应用程序](https://github.com/NetlinkPmTeam/Tools/blob/main/MobileApp/OpulinksWirelessUtilities/app-internaluse-release.apk) 
+ * [[下载] 电流功耗量测安卓测试应用程序](https://github.com/NetlinkPmTeam/Tools/blob/main/MobileApp/OpulinksWirelessUtilities/app-internaluse-release.apk) 
+ * [[下载] OPL2500A1电流功耗量测测试固件](https://github.com/NetlinkPmTeam/Tools/blob/main/MobileApp/OpulinksWirelessUtilities/opl2500_a1_CurMeasure_TestBuile_20221213.bin)
+ * [[下载] OPL1000A3电流功耗量测测试固件](https://github.com/NetlinkPmTeam/Tools/blob/main/MobileApp/OpulinksWirelessUtilities/opl1000_a3_CurMeasure_TestBuild_20221213.bin)
 >IOS
  * 请直接在手机APP Store上搜寻” **Opulinks** ”下载即可  
 ![OpulinsAPP_IOS](https://github.com/patty-kuo/WIKI_test/blob/master/app.PNG)
