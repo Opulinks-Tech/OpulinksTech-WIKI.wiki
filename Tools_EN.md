@@ -31,8 +31,6 @@
 >IOS  
  * Please search "Opulinks Wireless Utilities" in APP Store   
 ![OpulinsAPP_IOS](https://github.com/patty-kuo/WIKI_test/blob/master/app.PNG)
->WeChat  
- * [[Download] OPL1000 series/OPL2500 BLE config AP use WeChat source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z)
 
 ## OPL1000 series/OPL2500 RF Test Tool
  * [RF Test Tool with IQ2010](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/RF_Test_Tool/RF_Test_Tool) 
