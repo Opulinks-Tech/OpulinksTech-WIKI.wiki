@@ -21,12 +21,14 @@
 ![MPTool](https://github.com/NetlinkPmTeam/Tools/blob/main/Windows/MPTool/MPTool.png)
    
 ## Opulinks Wireless Utilities APP Download
- * [[Doc] OPL1000 series/OPL2500 BLE setup network user guide](https://github.com/Opulinks-Tech/Document/raw/master/SDK/en/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_ENG.pdf)   
+ * [[Doc] OPL1000 series/OPL2500 Opulinks Wireless Utilities user guide](https://github.com/NetlinkPmTeam/Tools/blob/main/MobileApp/OpulinksWirelessUtilities/OPL2500-Opulinks-Wireless-Utilities-user-guide_EN_1.0.pdf)   
 >Android
- * [[Download] OPL1000 series/OPL2500 BLE config AP by Andriod apk](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app.apk)
- * [[Download] OPL1000 series/OPL2500 BLE config AP use Andriod source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app_src.7z)      
+ * Please search "Opulinks Wireless Utilities" in Play Store   
+![OpulinsAPP_Android](https://github.com/patty-kuo/WIKI_test/blob/master/app_Android.PNG) 
+ * [[Download] Current measurement testing apk for Android](https://github.com/NetlinkPmTeam/Tools/blob/main/MobileApp/OpulinksWirelessUtilities/app-internaluse-release.apk)
+ * [[Download] Current measurement testing firmware image for OPL2500A1](https://github.com/NetlinkPmTeam/Tools/blob/main/MobileApp/OpulinksWirelessUtilities/opl2500_a1_CurMeasure_TestBuile_20221213.bin)      
 >IOS  
- * Please search "Opulinks" in APP Store   
+ * Please search "Opulinks Wireless Utilities" in APP Store   
 ![OpulinsAPP_IOS](https://github.com/patty-kuo/WIKI_test/blob/master/app.PNG)
 >WeChat  
  * [[Download] OPL1000 series/OPL2500 BLE config AP use WeChat source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z)
