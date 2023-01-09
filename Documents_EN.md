@@ -18,8 +18,9 @@
 * [Demo-BLE-setup-network-and-BLE-OTA-guide](https://github.com/Opulinks-Tech/Document/raw/master/SDK/en/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_UG0-15-2_ENG.pdf) 
 
 ## IOP Report
-* [ [ZH] WIFI-Router-Interoperabitily-List](https://github.com/Opulinks-Tech/Document/raw/master/Report/IOP_Report/OPL1000-WIFI-Router-Interoperabitily-List.pdf) 
-* [ [ZH] BLE-Router-Interoperabitily-List](https://github.com/Opulinks-Tech/Document/raw/master/Report/IOP_Report/OPL1000-BLE-Interoperability-List.pdf)  
+* [ [ZH] OPL2500 WIFI-Router-Interoperabitily-List](https://github.com/Opulinks-Tech/Document/blob/master/Report/IOP_Report/OPL2500-WIFI-Router-Interoperabitily_List_V1.1.pdf) 
+* [ [ZH] OPL1000 WIFI-Router-Interoperabitily-List](https://github.com/Opulinks-Tech/Document/raw/master/Report/IOP_Report/OPL1000-WIFI-Router-Interoperabitily-List.pdf) 
+* [ [ZH] OPL1000 BLE-Router-Interoperabitily-List](https://github.com/Opulinks-Tech/Document/raw/master/Report/IOP_Report/OPL1000-BLE-Interoperability-List.pdf)  
   
 ## HID Report
 * [[ZH] HID Report](https://github.com/Opulinks-Tech/Document/raw/master/Report/HID_Report/HID-Report_RE1-02-1.pdf) 
