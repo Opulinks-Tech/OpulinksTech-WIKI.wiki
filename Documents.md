@@ -16,8 +16,9 @@
 * [设定蓝牙配网及蓝牙OTA操作说明](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_UG1-15-3.pdf)  
 
 ## IOP 互联互通性测试报告
-* [WIFI联通性测试报告](https://github.com/Opulinks-Tech/Document/raw/master/Report/IOP_Report/OPL1000-WIFI-Router-Interoperabitily-List.pdf) 
-* [BLE联通性测试报告](https://github.com/Opulinks-Tech/Document/raw/master/Report/IOP_Report/OPL1000-BLE-Interoperability-List.pdf)  
+* [OPL2500 WIFI联通性测试报告](https://github.com/Opulinks-Tech/Document/blob/master/Report/IOP_Report/OPL2500-WIFI-Router-Interoperabitily_List_V1.1.pdf)
+* [OPL1000 WIFI联通性测试报告](https://github.com/Opulinks-Tech/Document/raw/master/Report/IOP_Report/OPL1000-WIFI-Router-Interoperabitily-List.pdf) 
+* [OPL1000 BLE联通性测试报告](https://github.com/Opulinks-Tech/Document/raw/master/Report/IOP_Report/OPL1000-BLE-Interoperability-List.pdf)  
   
 ## HID测试报告
 * [HID测试报告](https://github.com/Opulinks-Tech/Document/raw/master/Report/HID_Report/HID-Report_RE1-02-1.pdf)
