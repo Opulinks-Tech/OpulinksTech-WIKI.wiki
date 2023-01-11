@@ -17,7 +17,7 @@
 * 2016.12 - 註冊成立 Opulinks 
 * 2017.08 - 於深圳註冊成立Opulinks深圳分公司
 
-# 主要产品
+# 主要產品
 ![OPL2500](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500_IC1.0.png) 
 :link:OPL2500 WIFI/BLE雙模低功耗晶片 [【產品設計介紹】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product)
 
@@ -51,22 +51,22 @@
 * 地址：1190 Roosevelt Suite #200, Irvine, CA 92620, USA  
 ![location](https://github.com/patty-kuo/WIKI_test/blob/master/global.PNG)  
 
-# 新闻  
-* 旺凌(OPL2500) Wi-Fi联盟认证书[【链结】](https://www.wi-fi.org/zh-hant/content/search-page?keys=OPL2500)  
-* 旺凌(OPL1000) Wi-Fi联盟认证书[【链结】](https://www.wi-fi.org/zh-hant/content/search-page?keys=opulinks)  
-* 旺凌(OPL1000/ OPL1200)BQB认证信息[【链结】](https://launchstudio.bluetooth.com/ListingDetails/94084)
-* **旺凌科技获得阿里云IOT技术认证**  
+# 公司新聞   
+* 旺淩(OPL2500) Wi-Fi聯盟認證書[【鏈結】](https://www.wi-fi.org/zh-hant/content/search-page?keys=OPL2500)  
+* 旺淩(OPL1000) Wi-Fi聯盟認證書[【鏈結】](https://www.wi-fi.org/zh-hant/content/search-page?keys=opulinks)  
+* 旺淩(OPL1000/ OPL1200)BQB認證資訊[【鏈結】](https://launchstudio.bluetooth.com/ListingDetails/94084)
+* **旺淩科技獲得阿里雲IOT技術認證**  
 ![Ali](https://github.com/patty-kuo/WIKI_test/blob/master/%E9%98%BF%E9%87%8C%E9%9B%B2%E8%AA%8D%E8%AD%89.PNG)
   
 
 
 # 更多
-* wiki主页：https://github.com/Opulinks-Tech/opulinkstech-wiki/wiki  
-* 硬件参考设计介绍：https://github.com/Opulinks-Tech/OPL1000-HDK
-* 硬件模块资料：https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module
-* 文档资料下载：https://github.com/Opulinks-Tech/Document 
-* 微信公众号：
+* wiki主頁：https://github.com/Opulinks-Tech/opulinkstech-wiki/wiki  
+* 硬體參考設計介紹：https://github.com/Opulinks-Tech/OPL1000-HDK
+* 硬體模組資料：https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module
+* 文檔資料下載：https://github.com/Opulinks-Tech/Document 
+* 微信公眾號：
 ![avatar](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/blob/master/Opulinks_WeChatOfficialAccounts.jpg) 
   
-📺 [产品视频演示](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product_Video)  
+📺 [產品演示影片](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product_Video)  
 --
