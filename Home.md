@@ -5,48 +5,50 @@
 
 # 旺凌科技
 
-深圳旺凌科技有限公司 (Opulinks Technology)成立于2015年，是一家专业从事物联网WIFI/BLE双模芯片的研发、设计并提供整套解决方案的高新技术企业。旺凌科技设计的OPL1000芯片是一种嵌入式多标准 2.4 ghz 无线连接解决方案。它将 Wi-Fi 和低功耗蓝牙智能集成到一个单一的 SoC 中, 使物联网系统能够更轻松地进行互连设计并连接到云,并具有更高的灵活性。专为需要低功耗的新兴物联网产品应用而设计, 从零开始。它提供了业界最低的功耗、最高的性能、轻松的连接、可扩展的网络和最低的系统成本。  
+深圳旺淩科技有限公司 (Opulinks Technology)成立於2015年，是一家專業從事物聯網WIFI/BLE雙模晶片的研發、設計並提供整套解決方案的高新技術企業。旺淩科技設計的OPL1000晶片是一種嵌入式多標準 2.4 ghz 無線連接解決方案。它將 Wi-Fi 和低功耗藍牙智慧集成到一個單一的 SoC 中, 使物聯網系統能夠更輕鬆地進行互連設計並連接到雲,並具有更高的靈活性。專為需要低功耗的新興物聯網產品應用而設計, 從零開始。它提供了業界最低的功耗、最高的性能、輕鬆的連接、可擴展的網路和最低的系統成本。  
   
-:computer:公司网页[【请点此】](http://www.opulinks.com.cn/)　
+:computer:公司網頁[【請點此】](http://www.opulinks.com.cn/)　
 
 
-# 发展历程
+# 發展歷程
 
-* 2015.04 - 在美国南加州Irvine组织射频和通信系统研发团队
-* 2015.07 - 在台湾注册成立 NetlinkC
-* 2016.12 - 注册成立 Opulinks,并在上海建立分公司
-* 2017.08 - 在深圳注册成立Opulinks深圳分公司
+* 2015.04 - 於美國南加州Irvine組織射頻和通信系統研發團隊
+* 2015.07 - 於臺灣註冊成立 NetlinkC
+* 2016.12 - 註冊成立 Opulinks 
+* 2017.08 - 於深圳註冊成立Opulinks深圳分公司
 
 # 主要产品
 ![OPL2500](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500_IC1.0.png) 
-:link:OPL2500 WIFI/BLE双模低功耗芯片 [【产品设计介紹】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product)
+:link:OPL2500 WIFI/BLE雙模低功耗晶片 [【產品設計介紹】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product)
 
 ![OPL1000](https://github.com/patty-kuo/WIKI_test/blob/master/OPL1000_S.PNG) 
-:link:OPL1000 WIFI/BLE双模低功耗芯片 [【产品设计介紹】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product) 
+:link:OPL1000 WIFI/BLE雙模低功耗晶片 [【產品設計介紹】](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product) 
 
-# 公司亮点
-* 极大性能，兼具超低功耗、多模运行、主控特点
-* 应用广泛，市场大
-* 价格低，具有市场竞争优势
-* 自主研发，精准的研发路线，难以复制
+# 公司亮點
+* 極大性能，兼具超低功耗、多模運行、主控特點
+* 應用廣泛，市場大
+* 價格低，具有市場競爭優勢
+* 自主研發，精準的研發路線，難以複製
 
-# 应用市场
+# 應用市場
 ![Key_Selling_Point](https://github.com/patty-kuo/WIKI_test/blob/master/Key_Selling_Point.PNG)
-:bulb:推动物联网无线连接融合，整合物联网碎片化市场  
 
-# 联系我们  
-**深圳旺凌科技有限公司**
-* 电话：0755-86575705  
-* 地址：中国深圳市南山区桃园路田厦金牛广场A座2110室 
-* 销售咨询E-mail: sales@opulinks.com
+:bulb:推動物聯網無線連接融合，整合物聯網碎片化市場 
+
+# 聯繫我們  
     
-**网联通讯股份有限公司**
-* 电话:  +886-3-6682869
-* 地址: 台灣新竹县竹北市复兴三路二段168号9楼之1(暐顺PLAZA 6+)
-   
+**網聯通訊股份有限公司**
+* 電話：+886-3-6682869
+* 地址：台灣新竹縣竹北市復興三路二段168號9樓之1(暐順PLAZA 6+)
+
+**深圳旺淩科技有限公司**
+* 電話：+86-0755-86575705  
+* 地址：中國深圳市南山區桃園路田廈金牛廣場A座2110室 
+* 銷售諮詢E-mail: sales@opulinks.com
+
 **Spatiallink Corporation**
-* 电话: +1 (209) 675-9231
-* 地址: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA  
+* 電話：+1 (209) 675-9231
+* 地址：1190 Roosevelt Suite #200, Irvine, CA 92620, USA  
 ![location](https://github.com/patty-kuo/WIKI_test/blob/master/global.PNG)  
 
 # 新闻  
