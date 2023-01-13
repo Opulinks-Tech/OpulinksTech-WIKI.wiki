@@ -12,10 +12,14 @@
 
 # 發展歷程
 
-* 2015.04 - 於美國南加州Irvine組織射頻和通信系統研發團隊
-* 2015.07 - 於臺灣註冊成立 NetlinkC
-* 2016.12 - 註冊成立 Opulinks 
-* 2017.08 - 於深圳註冊成立Opulinks深圳分公司
+* 2015 - 於美國南加州Irvine組織射頻和通信系統研發團隊
+* 2015 - 於臺灣註冊成立網聯通訊 (Netlink Communication Corporation)
+* 2016 - 註冊成立晶片品牌旺凌科技 (Opulinks) 
+* 2017 - 於深圳註冊成立深圳旺凌科技分公司
+* 2019 - 量產第一代超低功耗物聯網SoC OPL1000系列
+* 2021 - WIFI6射頻測試晶片驗證完成
+* 2022 - 量產全球第一顆超低功耗WIFI6+BLE5.2 雙模晶片. 並於202211月取得 WIFI聯盟 WIFI6認證
+
 
 # 主要產品
 ![OPL2500](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500_IC1.0.png) 
