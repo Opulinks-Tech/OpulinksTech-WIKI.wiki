@@ -56,7 +56,7 @@
 ![location](https://github.com/patty-kuo/WIKI_test/blob/master/global.PNG)  
 
 # 公司新聞   
-* 旺淩(OPL2500) Wi-Fi聯盟認證書[【連結】](https://www.wi-fi.org/zh-hant/content/search-page?keys=OPL2500)  
+* 旺淩(OPL2500) Wi-Fi聯盟認證書[【連結】](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/WFA120458%20(OPL2500).pdf) 
 * 旺淩(OPL1000) Wi-Fi聯盟認證書[【連結】](https://www.wi-fi.org/zh-hant/content/search-page?keys=opulinks)  
 * 旺淩(OPL1000/ OPL1200)BQB認證資訊[【連結】](https://launchstudio.bluetooth.com/ListingDetails/94084)
 * **旺淩科技獲得阿里雲IOT技術認證**  
