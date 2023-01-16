@@ -1,4 +1,4 @@
-[中文](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1000)  |  [English](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1000_en)  
+[繁體中文](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1000)  |  [English](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_OPL1000_en)  
 
 
 [![home_button](https://github.com/patty-kuo/WIKI_test/blob/master/home_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Home_EN)  [![product_button](https://github.com/patty-kuo/WIKI_test/blob/master/products_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/product_EN)  [![SDK_button](https://github.com/patty-kuo/WIKI_test/blob/master/SDK_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/SDK_EN)  [![HDK_button](https://github.com/patty-kuo/WIKI_test/blob/master/HDK_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/HDK_EN) 
