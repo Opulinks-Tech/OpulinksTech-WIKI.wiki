@@ -28,6 +28,7 @@
  * [[Download] Current measurement testing apk for Android](https://github.com/NetlinkPmTeam/Tools/blob/main/MobileApp/OpulinksWirelessUtilities/app-internaluse-release.apk)
  * [[Download] Current measurement testing firmware image for OPL2500 (Base on OPL2500A0 SDKv2.0)](https://github.com/NetlinkPmTeam/Tools/blob/main/MobileApp/OpulinksWirelessUtilities/opl2500_sdk_2_0_CurMeasure_TestBuild_20230118.bin)
  * [[Download] Current measurement testing firmware image for OPL1600 (Base on OPL1000A3 SDKv3.4)](https://github.com/NetlinkPmTeam/Tools/blob/main/MobileApp/OpulinksWirelessUtilities/opl1000_a3_CurMeasure_TsetBuild_20221214.bin)
+* [[Download] Current measurement application note](https://github.com/NetlinkPmTeam/Tools/blob/main/MobileApp/OpulinksWirelessUtilities/OPL2500-Power-Compare-app-note_CN_1.0.pdf)
 >IOS  
  * Please search "Opulinks Wireless Utilities" in APP Store   
 ![OpulinsAPP_IOS](https://github.com/patty-kuo/WIKI_test/blob/master/app.PNG)
