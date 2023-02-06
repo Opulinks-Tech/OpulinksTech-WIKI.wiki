@@ -21,7 +21,9 @@
 ![OPL2500_pin](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500_pin.2.png)  
 
 📓 [[文檔] OPL2500-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/blob/master/DataSheet/OPL2500-Non-NDA-%20DS0-v1.3.pdf)
-  
+📓 [[文檔] OPL2500 模塊規格書(Module Datasheet)](https://github.com/Opulinks-Tech/OPL2500A0-HDK)
+    
+
  ## OPL1000系列  
 ### OPL1000
     - Wi-Fi 11b 至11Mbps
