@@ -35,15 +35,16 @@ Founded in 2015, Opulink is a fabless IC design company focusing on multi-mode w
 ![Key_Selling_Point_EN ](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/%E4%B8%BB%E5%8A%9B%E7%94%A2%E5%93%81.png)
 To integrate fragmented requirements in IoT market and to enrich more application scenarios 
 
-# Contact  
-**Shenzhen Opulinks Technology Ltd.**
-* Tel.： +86 13424309702  
-* Address：Room 2110, Bld. A, Tianxha Taurus plaza, Taoyuan Rd., Nanshan District, Shenzhen, China  
+# Contact
     
 **Netlink Communication Corp.**
 * Tel.:  +886-3-6682869
 * Address: 9F.-1, ,No.168, Sec. 2, Fuxing 3rd Rd., Zhubei City, Hsinchu County 302, Taiwan, R.O.C. (PLAZA 6+))
-   
+  
+**Shenzhen Opulinks Technology Ltd.**
+* Tel.： +86 13424309702  
+* Address：Room 2110, Bld. A, Tianxha Taurus plaza, Taoyuan Rd., Nanshan District, Shenzhen, China  
+
 **Spatiallink Corporation**  
 * Tel.:  +1 (209) 675-9231  
 * Address: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA  
