@@ -32,7 +32,7 @@ Founded in 2015, Opulink is a fabless IC design company focusing on multi-mode w
 * Technical and  Management Team with extensive experience in wireless communication industry
 
 # Market
-![Key_Selling_Point_EN ](https://github.com/patty-kuo/WIKI_test/blob/master/Key_Selling_Point_EN.PNG)
+![Key_Selling_Point_EN ](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/%E4%B8%BB%E5%8A%9B%E7%94%A2%E5%93%81.png)
 To integrate fragmented requirements in IoT market and to enrich more application scenarios 
 
 # Contact  
@@ -48,7 +48,7 @@ To integrate fragmented requirements in IoT market and to enrich more applicatio
 * Tel.:  +1 (209) 675-9231  
 * Address: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA  
 
-![location](https://github.com/patty-kuo/WIKI_test/blob/master/global.PNG)    
+![location](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/global.png)    
   
 # News  
 * **Opulinks OPL2500 SoC Receives WIFI6 Certification**[【Link】](https://www.wi-fi.org/content/search-page?keys=OPL2500)
