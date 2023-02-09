@@ -5,7 +5,7 @@
 
 # 旺凌科技
 
-旺淩科技有限公司 (Opulinks Technology)成立於2015年，是一家專業從事物聯網WIFI/BLE雙模晶片的研發、設計並提供整套解決方案的高新技術企業。旺淩科技設計的OPL1000晶片是一種嵌入式多標準 2.4 ghz 無線連接解決方案。它將 Wi-Fi 和低功耗藍牙智慧集成到一個單一的 SoC 中，使物聯網系統能夠更輕鬆地進行互連設計並連接到雲,並具有更高的靈活性。專為需要低功耗的新興物聯網產品應用而設計，從零開始。它提供了業界最低的功耗、最高的性能、輕鬆的連接、可擴展的網路和最低的系統成本。  
+旺淩科技有限公司 (Opulinks Technology)成立於2015年，是一家專業從事物聯網WIFI/BLE雙模晶片的研發、設計並提供整套解決方案的高新技術企業。旺淩科技設計的OPL1000晶片是一種嵌入式多標準 2.4 GHz 無線連接解決方案。它將 Wi-Fi 和低功耗藍牙智慧集成到一個單一的 SoC 中，使物聯網系統能夠更輕鬆地進行互連設計並連接到雲,並具有更高的靈活性。專為需要低功耗的新興物聯網產品應用而設計，從零開始。它提供了業界最低的功耗、最高的性能、輕鬆的連接、可擴展的網路和最低的系統成本。  
   
 :computer:公司網頁[【請點此】](http://www.opulinks.com.cn/)　
 
@@ -34,8 +34,8 @@
 * 價格低，具有市場競爭優勢
 * 自主研發，精準的研發路線，難以複製
 
-# 應用市場
-![Key_Selling_Point](https://github.com/patty-kuo/WIKI_test/blob/master/Key_Selling_Point.PNG)
+# 應用場景
+![Key_Selling_Point](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/%E4%B8%BB%E5%8A%9B%E7%94%A2%E5%93%81.png)
 
 :bulb:推動物聯網無線連接融合，整合物聯網碎片化市場 
 
@@ -53,7 +53,7 @@
 **Spatiallink Corporation**
 * 電話：+1 (209) 675-9231
 * 地址：1190 Roosevelt Suite #200, Irvine, CA 92620, USA  
-![location](https://github.com/patty-kuo/WIKI_test/blob/master/global.PNG)  
+![location](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/global.png)  
 
 # 公司新聞   
 * 旺淩(OPL2500) Wi-Fi聯盟認證書[【連結】](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/WFA120458%20(OPL2500).pdf) 
