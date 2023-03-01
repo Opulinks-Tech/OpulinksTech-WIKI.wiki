@@ -32,7 +32,8 @@ Founded in 2015, Opulink is a fabless IC design company focusing on multi-mode w
 * Technical and  Management Team with extensive experience in wireless communication industry
 
 # Market
-![Key_Selling_Point_EN ](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/%E4%B8%BB%E5%8A%9B%E7%94%A2%E5%93%81.png)
+![Key_Selling_Point_EN ](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/market.png)
+ 
 To integrate fragmented requirements in IoT market and to enrich more application scenarios 
 
 # Contact
