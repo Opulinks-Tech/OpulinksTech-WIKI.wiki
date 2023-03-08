@@ -42,7 +42,7 @@ To integrate fragmented requirements in IoT market and to enrich more applicatio
 
 # Contact
     
-**Netlink Communication Corp.**
+**Netlink Communication Corp. (Opulinks)**
 * Tel.:  +886-3-6682869
 * Address: 9F.-1, ,No.168, Sec. 2, Fuxing 3rd Rd., Zhubei City, Hsinchu County 302, Taiwan, R.O.C. (PLAZA 6+))
   
