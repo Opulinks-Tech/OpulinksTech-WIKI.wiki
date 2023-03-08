@@ -19,6 +19,7 @@ Founded in 2015, Opulink is a fabless IC design company focusing on multi-mode w
 * 2017 - Opulinks incorporated in ShenZhen, China
 * 2019 - Mass production of the first generation of ultra-low power IoT SoC OPL1000 series
 * 2021 - WIFI6 chip verification completed
+* 2022- Announce the world first ultra low power WIFI6+BLE5.2 SoC , and also received WIFI6 certification from WIFI Alliance on end of Nov. 2022.
 
 
 # Main Product
