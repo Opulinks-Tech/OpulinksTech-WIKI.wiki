@@ -47,7 +47,7 @@ To integrate fragmented requirements in IoT market and to enrich more applicatio
   
 **Shenzhen Opulinks Technology Ltd.**
 * Tel.： +86 13424309702  
-* Address：Room 2110, Bld. A, Tianxha Taurus plaza, Taoyuan Rd., Nanshan District, Shenzhen, China  
+* Address：Room 3019, Bld. B, Tianxha Taurus plaza, Taoyuan Rd., Nanshan District, Shenzhen, China  
 
 **Spatiallink Corporation**  
 * Tel.:  +1 (209) 675-9231  
