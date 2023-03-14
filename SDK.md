@@ -18,7 +18,7 @@
 **OPL2500基於iperf測量WIFI頻寬**  
 > 演示如何使用OPL2500內部iperf函數評估WIFI通信頻寬
  * [OPL2500基於iperf測量WIFI頻寬演示](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Demo/iperf)
- * [OPL2500基於iperf測量WIFI頻寬工程源碼](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/SDK/APS_PATCH/examples/wifi/iperf)
+ * [OPL2500基於iperf測量WIFI頻寬工程源碼](https://github.com/Opulinks-Tech/OPL2500A0-SDK/tree/main/SDK/APS_PATCH/examples/wifi/iperf)
  * [[文檔] iperf網路性能測試工具](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/iperf/OPL1000-Iperf-Measurement-Guide.pdf) 
 
 
