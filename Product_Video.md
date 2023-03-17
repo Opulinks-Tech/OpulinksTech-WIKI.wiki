@@ -5,9 +5,9 @@
   
     
 # 藍芽配網 :satellite:    
-| [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](https://github.com/NetlinkPmTeam/video/blob/master/selfcare3.mp4)|
+| [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](https://github.com/NetlinkPmTeam/video/blob/master/temp_subtitle.mp4)|
 | -------------- |    
-| 📺  [影片演示](https://github.com/NetlinkPmTeam/video/blob/master/selfcare3.mp4) | 
+| 📺  [影片演示](https://github.com/NetlinkPmTeam/video/blob/master/temp_subtitle.mp4) | 
 | **特色:** 真雙模優勢、WIFI 配網開發快速、操作簡單、免學習 |
 | **功能描述:** 藍芽快速將物聯網連上WIFI              |  
 | **影片使用APP:** 云智能|  
@@ -15,9 +15,9 @@
   
 # 類別: _感測器_ 
 ### 產品名稱: WIFI 門磁  :door: 
-| [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |
+| [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](https://github.com/NetlinkPmTeam/video/blob/master/doorsensor_subtitle.mp4) |
 | -------------- | 
-| 📺  [影片演示](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |   
+| 📺  [影片演示](https://github.com/NetlinkPmTeam/video/blob/master/doorsensor_subtitle.mp4) |   
 | **特色:** 低功耗、低成本、配網操作簡單、WiFi長時間連接|  
 | **雲方案:** 目前客戶產品支援阿里云、酷宅|  
 | **長連接待機平均功耗:** 130uA|
@@ -29,9 +29,9 @@
   
 # 類別: _燈_   
 ### 產品名稱: 球泡燈  :bulb: 
-| [![bulb](https://github.com/patty-kuo/WIKI_test/blob/master/bulb.PNG)](http://118.31.62.158/git/media/light.mp4 "video") | 
+| [![bulb](https://github.com/patty-kuo/WIKI_test/blob/master/bulb.PNG)](https://github.com/NetlinkPmTeam/video/blob/master/light.mp4) | 
 | -------------- |  
-| 📺  [影片演示](http://118.31.62.158/git/media/light.mp4 "video") | 
+| 📺  [影片演示](https://github.com/NetlinkPmTeam/video/blob/master/light.mp4) | 
 | **特色:** 成本低、配網快、配網操作簡單、雙向控制| 
 | **雲方案:** 目前客戶產品支援阿里云| 
 | **功能描述:** 可利用手機控制開關、閃爍、變色、律動...等變化|  
@@ -41,9 +41,9 @@
   
 # 類別: _醫療_   
 ### 產品名稱: WIFI 智能體溫貼  :hospital:
-| [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/tempsensor.PNG)](http://118.31.62.158/git/media/tempsensor.mp4 "video") |   
+| [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/tempsensor.PNG)](https://github.com/NetlinkPmTeam/video/blob/master/tempsensor.mp4) |   
 | -------------- | 
-| 📺  [影片演示](http://118.31.62.158/git/media/tempsensor.mp4 "video") | 
+| 📺  [影片演示](https://github.com/NetlinkPmTeam/video/blob/master/tempsensor.mp4) | 
 | **特色:** 低功耗、低成本、體積小、WiFi長時間連接、可搭配雲方案及後臺管理|  
 | **雲方案:** 目前客戶產品支援阿里云、亞馬遜云、私有云| 
 | **使用週期:** 溫度上報頻率20秒，CR2032 可連續使用 40 天。| 
@@ -55,9 +55,9 @@
   
 # 類別: _其它_ 
 ### 產品名稱: 電子日曆  :city_sunrise:
-| [![epage](https://github.com/patty-kuo/WIKI_test/blob/master/epage.PNG)](http://118.31.62.158/git/media/ePage_subtitle.mp4 "video") |   
+| [![epage](https://github.com/patty-kuo/WIKI_test/blob/master/epage.PNG)](https://github.com/NetlinkPmTeam/video/blob/master/ePage_subtitle.mp4) |   
 | -------------- | 
-| 📺  [影片演示](http://118.31.62.158/git/media/ePage_subtitle.mp4 "video") | 
+| 📺  [影片演示](https://github.com/NetlinkPmTeam/video/blob/master/ePage_subtitle.mp4) | 
 | **特色:** 配網快、配網操作簡單、免下載任何APP|  
 | **雲方案:** 目前客戶產品支援私有云| 
 | **功能描述:** 手機直接上傳圖片，顯示於電子立牌中|   
@@ -66,9 +66,8 @@
 ---    
   
 ### 產品名稱: 小网关 :satellite:
-| [![epage](https://github.com/patty-kuo/WIKI_test/blob/master/inet.PNG)](http://118.31.62.158/git/media/gateway2.mp4 "video") |   
+| [![epage](https://github.com/patty-kuo/WIKI_test/blob/master/inet.PNG)]|   
 | -------------- | 
-| 📺  [影片演示](http://118.31.62.158/git/media/gateway2.mp4 "video") | 
 | **特色:** 配網快、配網操作簡單、擷取藍芽廣播有用資訊|  
 | **雲方案:** 目前客戶產品支援阿里云、私有云| 
 | **功能描述:** 透過藍芽擷取資訊，傳送至雲端，本影片藉由小米溫濕度展示|      
