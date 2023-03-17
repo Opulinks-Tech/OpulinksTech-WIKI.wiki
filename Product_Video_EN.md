@@ -5,9 +5,9 @@
   
   
 # Seamless BLE Assisted WiFi AP Config :satellite:    
-| [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](http://118.31.62.158/git/media/WIFIBLE_en2.mp4 "video")|
+| [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](https://github.com/NetlinkPmTeam/video/blob/master/temp_en2.mp4)|
 | -------------- |    
-| 📺  [Video](http://118.31.62.158/git/media/WIFIBLE_en2.mp4 "video") | 
+| 📺  [Video](https://github.com/NetlinkPmTeam/video/blob/master/temp_en2.mp4) | 
 | **Features:** True dual-mode architecture, Fast development & Time to Market, Ease of use |
 | **Functional Description:** Fast & seamless connection to WIFI network through BLE|  
 | **APP Used in Video:** Cloud Intelligence|  
@@ -15,9 +15,9 @@
   
 # Category: _Sensor_ 
 ### Product Name: WIFI Door Sensor  :door: 
-| [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |
+| [![doorsensor](https://github.com/patty-kuo/WIKI_test/blob/master/doorsensor.PNG)](https://github.com/NetlinkPmTeam/video/blob/master/doorsensor_subtitle.mp4) |
 | -------------- | 
-| 📺  [Video](http://118.31.62.158/git/media/doorsensor_subtitle.mp4 "video") |   
+| 📺  [Video](https://github.com/NetlinkPmTeam/video/blob/master/doorsensor_subtitle.mp4) |   
 | **Features:** Ultra low power, Low cost, Continuous connection to WiFi AP for low latency |  
 | **Cloud:** Alibaba Cloud, Coolkit|  
 | **Standby Average Power Consumption:** 130uA|
@@ -29,9 +29,9 @@
   
 # Category: _Light_   
 ### Product Name: Smart WIFI Bulb  :bulb: 
-| [![bulb](https://github.com/patty-kuo/WIKI_test/blob/master/bulb.PNG)](http://118.31.62.158/git/media/light.mp4 "video") | 
+| [![bulb](https://github.com/patty-kuo/WIKI_test/blob/master/bulb.PNG)](https://github.com/NetlinkPmTeam/video/blob/master/light.mp4) | 
 | -------------- |  
-| 📺  [Video](http://118.31.62.158/git/media/light.mp4 "video") | 
+| 📺  [Video](https://github.com/NetlinkPmTeam/video/blob/master/light.mp4) | 
 | **Features:** Low cost, Quick connect to the cloud, Bi-directional Control | 
 | **Cloud:** Alibaba Cloud| 
 | **Functional Description:** Use mobile APP to control smart bulb with on/off, blinking, color change, rhythmic lighting etc. functions |  
@@ -41,9 +41,9 @@
   
 # Category: _Medical Equipment_   
 ### Product Name: WiFi/BLE Temperature Monitor Sensor   :hospital:
-| [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/tempsensor.PNG)](http://118.31.62.158/git/media/temp_en2.mp4 "video") |   
+| [![temp](https://github.com/patty-kuo/WIKI_test/blob/master/tempsensor.PNG)](https://github.com/NetlinkPmTeam/video/blob/master/temp_en2.mp4) |   
 | -------------- | 
-| 📺  [Video](http://118.31.62.158/git/media/temp_en2.mp4 "video") | 
+| 📺  [Video](https://github.com/NetlinkPmTeam/video/blob/master/temp_en2.mp4) | 
 | **Features:** Ultra low power, Low cost, Small size, continuous connection to AP for low latency, total solution along with iOS/Android App and cloud dashboard management features|  
 | **Cloud:** Alibaba Cloud, AWS Cloud, Private Cloud| 
 | **Life Cycle:** Reporting temperature data every 20 seconds, expected battery life of about 25 days with CR2032 coin cell battery | 
