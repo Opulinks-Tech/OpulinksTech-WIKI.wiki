@@ -5,9 +5,9 @@
   
     
 # 藍芽配網 :satellite:    
-| [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](https://github.com/NetlinkPmTeam/video/blob/master/temp_subtitle.mp4)|
+| [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](https://github.com/NetlinkPmTeam/video/blob/master/WIFIBLE_subtitle.mp4)|
 | -------------- |    
-| 📺  [影片演示](https://github.com/NetlinkPmTeam/video/blob/master/temp_subtitle.mp4) | 
+| 📺  [影片演示](https://github.com/NetlinkPmTeam/video/blob/master/WIFIBLE_subtitle.mp4) | 
 | **特色:** 真雙模優勢、WIFI 配網開發快速、操作簡單、免學習 |
 | **功能描述:** 藍芽快速將物聯網連上WIFI              |  
 | **影片使用APP:** 云智能|  
