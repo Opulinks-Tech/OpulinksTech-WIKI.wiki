@@ -5,9 +5,9 @@
   
   
 # Seamless BLE Assisted WiFi AP Config :satellite:    
-| [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](https://github.com/NetlinkPmTeam/video/blob/master/temp_en2.mp4)|
+| [![opl1000](https://github.com/patty-kuo/WIKI_test/blob/master/ble1.PNG)](https://github.com/NetlinkPmTeam/video/blob/master/WIFIBLE_en2.mp4)|
 | -------------- |    
-| 📺  [Video](https://github.com/NetlinkPmTeam/video/blob/master/temp_en2.mp4) | 
+| 📺  [Video](https://github.com/NetlinkPmTeam/video/blob/master/WIFIBLE_en2.mp4) | 
 | **Features:** True dual-mode architecture, Fast development & Time to Market, Ease of use |
 | **Functional Description:** Fast & seamless connection to WIFI network through BLE|  
 | **APP Used in Video:** Cloud Intelligence|  
