@@ -21,7 +21,7 @@
   
 ![OPL2500_pin](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/OPL2500_pin.2.png)  
   
-📓 [[Doc] OPL2500-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/blob/master/DataSheet/OPL2500-Non-NDA-%20DS0-v1.5.pdf)  
+📓 [[Doc] OPL2500-DataSheet-NonNDA](https://github.com/Opulinks-Tech/Document/blob/master/DataSheet/OPL2500-DataSheet-NonNDA_Version_1.5.pdf)  
 
  
 ### OPL1000
