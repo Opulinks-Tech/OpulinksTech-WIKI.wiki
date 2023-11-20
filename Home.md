@@ -52,13 +52,13 @@
 
 **Spatiallink Corporation**
 * 電話：+1 (209) 675-9231
-* 地址：1190 Roosevelt Suite #200, Irvine, CA 92620, USA  
+* 地址：2400 Barranca Pkwy STE 1621, Irvine, CA 92606, USA  
 ![location](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/global.png)  
 
 # 公司新聞   
 * 旺淩(OPL2500) Wi-Fi聯盟認證書[【連結】](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/WFA120458%20(OPL2500).pdf) 
 * 旺淩(OPL1000) Wi-Fi聯盟認證書[【連結】](https://www.wi-fi.org/zh-hant/content/search-page?keys=opulinks)  
-* 旺淩(OPL1000/ OPL1200)BQB認證資訊[【連結】](https://launchstudio.bluetooth.com/ListingDetails/94084)
+* 旺淩(OPL1000/ OPL1200/ OPL2500)BQB認證資訊[【連結】](https://launchstudio.bluetooth.com/ListingDetails/94084)
 * **旺淩科技獲得阿里雲IOT技術認證**  
 ![Ali](https://github.com/patty-kuo/WIKI_test/blob/master/%E9%98%BF%E9%87%8C%E9%9B%B2%E8%AA%8D%E8%AD%89.PNG)
   
