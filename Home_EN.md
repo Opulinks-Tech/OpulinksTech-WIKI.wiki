@@ -51,7 +51,7 @@ To integrate fragmented requirements in IoT market and to enrich more applicatio
 
 **Spatiallink Corporation**  
 * Tel.:  +1 (209) 675-9231  
-* Address: 1190 Roosevelt Suite #200, Irvine, CA 92620, USA  
+* Address: 2400 Barranca Pkwy STE 1621, Irvine, CA 92606, USA  
 
 ![location](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/global.png)    
   
