@@ -9,7 +9,7 @@
 
 Founded in 2015, Opulink is a fabless IC design company focusing on multi-mode wireless IoT communication SoC. Our first product OPL1000 is an embedded multi-standard 2.4GHz wireless connectivity solution. It integrates Wi-Fi and Bluetooth Smart into one single SoC to facilitate IoT system interconnect design and enabling connection to the cloud with ease & more flexibility. Designed from scratch targeting exclusively for emerging IoT product applications where low power is demanded. It delivers industry lowest power consumption, highest performance, hassles free connectivity, scalable network, and lowest system cost.  
 
-:computer:[【Web Page】](https://opulinks.com/)　
+:computer:[【Opulinks Website】](https://www.opulinks.com/)　
 
 # Milestones 
 
