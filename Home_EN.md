@@ -57,8 +57,8 @@ To integrate fragmented requirements in IoT market and to enrich more applicatio
   
 # News  
 * **Opulinks (OPL2500) SoC Receives WIFI6 Certification**[【Link】](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/WFA120458%20(OPL2500).pdf)
-* **Opulinks (OPL1000) SoC Receives WIFI Certification**[【Link】](https://www.wi-fi.org/content/search-page?keys=OPL1000)  
-* **Opulinks (OPL1000/ OPL1200/ OPL2500)BQB Certification[【Link】](https://launchstudio.bluetooth.com/ListingDetails/94084)
+* **Opulinks (OPL1000) SoC Receives WIFI Certification**[【Link】](https://www.wi-fi.org/product-finder-results?keywords=opulinks)  
+* **Opulinks (OPL1000/ OPL1200/ OPL2500)BQB Certification**[【Link】](https://launchstudio.bluetooth.com/ListingDetails/94084)
 
 * **Opulinks Technology obtained Alibaba Cloud IOT technology certification**  
 ![Ali](https://github.com/patty-kuo/WIKI_test/blob/master/%E9%98%BF%E9%87%8C%E9%9B%B2%E8%AA%8D%E8%AD%89.PNG)  
