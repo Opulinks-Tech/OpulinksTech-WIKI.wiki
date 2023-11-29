@@ -5,7 +5,7 @@
   
 
 ## OPL1000 series/OPL2500 DEVKIT Driver  
- * [CH340 Windows Drivers](https://github.com/NetlinkPmTeam/Tools/blob/main/Driver/USBToUART/CP210x_Windows_Drivers.7z) 
+ * [CH340 Windows Drivers](https://github.com/NetlinkPmTeam/Tools/blob/main/Driver/USBToUART/CH340_Windows_Drivers.7z) 
  * [CP210x Windows Drivers](https://github.com/NetlinkPmTeam/Tools/blob/main/Driver/USBToUART/CP210x_Windows_Drivers.7z) 
 
 ## OPL1000 series/OPL2500 Image Packing and Download Tool for Development
