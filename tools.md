@@ -4,8 +4,8 @@
    
   
 ## OPL1000系列/OPL2500 DEVKIT參考設計板串口驅動
- * [CH340串口驅動程式](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/CH340_Windows_Drivers) 
- * [CP210x串口驅動程式](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/CP210x_Windows_Drivers) 
+ * [CH340串口驅動程式](https://github.com/NetlinkPmTeam/Tools/blob/main/Driver/USBToUART/CH340_Windows_Drivers.7z) 
+ * [CP210x串口驅動程式](https://github.com/NetlinkPmTeam/Tools/blob/main/Driver/USBToUART/CP210x_Windows_Drivers.7z) 
 
 ## OPL1000系列/OPL2500 固件打包和下載工具
  * [[文檔] 固件打包和下載工具說明](https://github.com/NetlinkPmTeam/Tools/blob/main/Windows/DownloadTool/OPL2500-patch-download-tool-user-guide_CN_1.0.pdf)
