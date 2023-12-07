@@ -27,7 +27,7 @@
  * [[下載] 電流功耗量測安卓測試應用程式](https://github.com/NetlinkPmTeam/Tools/blob/main/MobileApp/OpulinksWirelessUtilities/app-internaluse-release.apk) 
  * [[下載] OPL2500電流功耗量測測試固件(基於OPL2500A0 SDKv3.3)](https://github.com/NetlinkPmTeam/Tools/blob/main/MobileApp/OpulinksWirelessUtilities/opl2500pV3_sdk_3_3_CurMeasure_TestBuild_20231207.bin)
  * [[下載] OPL1600電流功耗量測測試固件(基於OPL1000A3 SDKv3.4)](https://github.com/NetlinkPmTeam/Tools/blob/main/MobileApp/OpulinksWirelessUtilities/opl1000_a3_CurMeasure_TsetBuild_20221214.bin)
- * [[下載] 電流功耗量測對比應用說明](https://github.com/NetlinkPmTeam/Tools/blob/main/MobileApp/OpulinksWirelessUtilities/OPL2500-Power-Compare-app-note_CN_1.0.pdf)
+ * [[下載] 電流功耗量測對比應用說明](https://github.com/NetlinkPmTeam/Tools/blob/main/MobileApp/OpulinksWirelessUtilities/OPL2500-Power-Compare-app-note_CN_1.1.pdf)
 >IOS
  * 請直接在手機APP Store上搜尋” **Opulinks** ”下載即可  
 ![OpulinsAPP_IOS](https://github.com/patty-kuo/WIKI_test/blob/master/app.PNG)
