@@ -8,6 +8,5 @@
 * OPL1000/1200/1600最新模組  👉 [前往](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module)  
 * 歷史模組組合表 :  👉 [前往](https://github.com/Opulinks-Tech/OPL1000-HDK/tree/master/Module/History) 
     
-* [[文檔] OPL1000 HDK開發指南](https://github.com/Opulinks-Tech/Document/raw/master/HDK/OPL1000-HDK-Development-Guide_UG1-01-1.1.pdf)  
-      
+
 ---
