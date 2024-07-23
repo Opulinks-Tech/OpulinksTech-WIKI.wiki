@@ -38,7 +38,7 @@
 * [Daptive-DTIM-Solution-Guide](https://github.com/Opulinks-Tech/Document/blob/master/SDK/en/OPL1000-Adaptive-DTIM-Solution-Guide_ENG.pdf) 
 * [Power-Consumption-Measurement-Guide](https://github.com/Opulinks-Tech/Document/blob/master/SDK/en/OPL1000-Power-Consumption-Measurement-Guide_ENG.pdf) 
 * [OPL1000 Power-Saving-Introduction](https://github.com/Opulinks-Tech/Document/raw/master/SDK/en/OPL1000-Power-Saving-Introduction_ENG_UG0-19-1.pdf) 
-* [OPL2500 Low-Power Solution](https://https://github.com/Opulinks-Tech/Document/blob/master/SDK/en/OPL2500-Power-Saving-Introduction_ENG.pdf) 
+* [OPL2500 Low-Power Solution](https://github.com/Opulinks-Tech/Document/blob/master/SDK/en/OPL2500-Power-Saving-Introduction_ENG.pdf) 
 
 ## RF Testing
 * [RF-Testing-Guide](https://github.com/Opulinks-Tech/Document/blob/master/SDK/en/OPL1000-RF-Testing-Guide_ENG.pdf) 
