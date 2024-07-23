@@ -34,7 +34,8 @@
 ## 省電應用和功耗測量文檔
 * [應用於省電的自我調整DTIM解決方案](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-Adaptive-DTIM-Solution-Guide.pdf)  
 * [OPL1000功耗測量方法指南](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-Power-Consumption-Measurement-Guide.pdf)  
-* [OPL1000低功耗解決方案](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-Power-Saving-Introduction_UG1-19-1.pdf)  
+* [OPL1000低功耗解決方案](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-Power-Saving-Introduction_UG1-19-1.pdf) 
+* [OPL2500低功耗解決方案](https://github.com/Opulinks-Tech/Document/blob/master/SDK/zh_CN/OPL2500-Power-Saving-Introduction.pdf)   
 
 ## 射頻測試文檔
 * [OPL1000射頻性能測試方法說明](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-RF-Testing-Guide.pdf)  
